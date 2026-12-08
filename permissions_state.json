@@ -1,0 +1,47 @@
+{
+  "requests": [
+    {
+      "requestId": "c52a4ce2-26cc-4610-86bd-9c72059023e8",
+      "agentName": "test-win-pc",
+      "command": "node test_permissions.js",
+      "commandHash": "471ef53940801fd49e31bda34020cb947b8ac9214026d936306dbb86c8f9fda8",
+      "cwd": "C:\\Users\\abhay\\Downloads\\New folder\\prompt",
+      "reason": "Execute project operation",
+      "scope": "workspace:read-test",
+      "impact": "Executes a scoped command inside the project workspace",
+      "riskLevel": "medium",
+      "createdAt": 1796756502853,
+      "expiresAt": 1796756802853,
+      "decidedAt": null,
+      "decidedBy": null,
+      "status": "PENDING",
+      "sessionGrantId": null,
+      "decisionToken": null,
+      "executedOnce": false,
+      "dedupeKey": null,
+      "execution": null
+    },
+    {
+      "requestId": "fe0a6289-76d2-41e3-b851-f2dc4dbb47da",
+      "agentName": "test-win-pc",
+      "command": "node test_permissions.js",
+      "commandHash": "471ef53940801fd49e31bda34020cb947b8ac9214026d936306dbb86c8f9fda8",
+      "cwd": "C:\\Users\\abhay\\Downloads\\New folder\\prompt",
+      "reason": "Execute project operation",
+      "scope": "workspace:read-test",
+      "impact": "Executes a scoped command inside the project workspace",
+      "riskLevel": "low",
+      "createdAt": 1796756555558,
+      "expiresAt": 1796756855558,
+      "decidedAt": 1796756555569,
+      "decidedBy": "phone-cloud-user",
+      "status": "APPROVED_ONCE",
+      "sessionGrantId": null,
+      "decisionToken": "311b9b46d8d6bd821896aa58851fffc1",
+      "executedOnce": false,
+      "dedupeKey": null,
+      "execution": null
+    }
+  ],
+  "sessionGrants": []
+}

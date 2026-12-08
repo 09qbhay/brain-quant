@@ -1,0 +1,6901 @@
+{
+  "updatedAt": "2026-12-08T07:56:41.367Z",
+  "summary": {
+    "analyzedAlphas": 1113,
+    "submittedCount": 57,
+    "rejectedCount": 655,
+    "preferredPatterns": [
+      {
+        "pattern": "IV_Skew_Fnd",
+        "winRate": 0.131,
+        "avgSharpe": 1.64,
+        "submitted": 14
+      },
+      {
+        "pattern": "Fnd_Anl_Rev",
+        "winRate": 0.045,
+        "avgSharpe": 1.295,
+        "submitted": 14
+      },
+      {
+        "pattern": "Buzz_Reversal_Fnd",
+        "winRate": 0.087,
+        "avgSharpe": 0.806,
+        "submitted": 11
+      },
+      {
+        "pattern": "Other_Factor",
+        "winRate": 0.051,
+        "avgSharpe": 0.807,
+        "submitted": 7
+      },
+      {
+        "pattern": "Fnd_Social_Rev",
+        "winRate": 0.03,
+        "avgSharpe": 1.129,
+        "submitted": 4
+      },
+      {
+        "pattern": "VolAdj_Liquidity_Quality",
+        "winRate": 0.088,
+        "avgSharpe": 1.311,
+        "submitted": 3
+      },
+      {
+        "pattern": "IV_Ratio_Social",
+        "winRate": 0.095,
+        "avgSharpe": 1.634,
+        "submitted": 2
+      },
+      {
+        "pattern": "IV_Skew_Other",
+        "winRate": 0.038,
+        "avgSharpe": 1.925,
+        "submitted": 1
+      },
+      {
+        "pattern": "CoreRatio_Quality_Rev",
+        "winRate": 0.091,
+        "avgSharpe": 0.736,
+        "submitted": 1
+      },
+      {
+        "pattern": "IV_Skew_Social",
+        "winRate": 0,
+        "avgSharpe": 2.177,
+        "submitted": 0
+      },
+      {
+        "pattern": "IV_Ratio_Analyst",
+        "winRate": 0,
+        "avgSharpe": 2.03,
+        "submitted": 0
+      },
+      {
+        "pattern": "IV_Ratio_Fnd",
+        "winRate": 0,
+        "avgSharpe": 1.84,
+        "submitted": 0
+      },
+      {
+        "pattern": "IV_Ratio_Other",
+        "winRate": 0,
+        "avgSharpe": 1.148,
+        "submitted": 0
+      }
+    ],
+    "avoidedPatterns": [
+      {
+        "pattern": "CrossSection_GroupRank",
+        "reason": "Consistently weak performance (avgSharpe=0.251, 0/18 submitted)"
+      },
+      {
+        "pattern": "Risk_Beta_Factor",
+        "reason": "Consistently weak performance (avgSharpe=0.213, 0/4 submitted)"
+      },
+      {
+        "pattern": "IV_Term_VRP",
+        "reason": "Consistently weak performance (avgSharpe=-0.433, 0/6 submitted)"
+      },
+      {
+        "pattern": "Momentum_Reversal_Quality",
+        "reason": "Consistently weak performance (avgSharpe=0.28, 0/16 submitted)"
+      }
+    ]
+  },
+  "patterns": {
+    "CrossSection_GroupRank": {
+      "total": 18,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.251,
+      "avgFitness": 0.117,
+      "avgTurnover": 0.139,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.48,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 10,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "Buzz_Reversal_Fnd": {
+      "total": 127,
+      "submitted": 11,
+      "rejected": 99,
+      "winRate": 0.087,
+      "avgSharpe": 0.806,
+      "avgFitness": 0.608,
+      "avgTurnover": 0.202,
+      "avgSelfCorr": 0.652,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 83,
+        "CORRELATION": 15,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "IV_Ratio_Other": {
+      "total": 6,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 1.148,
+      "avgFitness": 0.58,
+      "avgTurnover": 0.261,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.27,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "News_Sentiment": {
+      "total": 72,
+      "submitted": 0,
+      "rejected": 60,
+      "winRate": 0,
+      "avgSharpe": 0.998,
+      "avgFitness": 0.671,
+      "avgTurnover": 0.17,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 52,
+        "CORRELATION": 6,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "IV_Skew_Social": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 2.177,
+      "avgFitness": 2.1,
+      "avgTurnover": 0.207,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.35,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Ratio_Social": {
+      "total": 21,
+      "submitted": 2,
+      "rejected": 4,
+      "winRate": 0.095,
+      "avgSharpe": 1.634,
+      "avgFitness": 1.248,
+      "avgTurnover": 0.189,
+      "avgSelfCorr": 0.744,
+      "maxSharpe": 2.34,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "Other_Factor": {
+      "total": 136,
+      "submitted": 7,
+      "rejected": 48,
+      "winRate": 0.051,
+      "avgSharpe": 0.807,
+      "avgFitness": 0.563,
+      "avgTurnover": 0.21,
+      "avgSelfCorr": 0.451,
+      "maxSharpe": 2.65,
+      "failures": {
+        "PERFORMANCE": 46,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Ratio_Fnd": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.84,
+      "avgFitness": 1.73,
+      "avgTurnover": 0.176,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.34,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Ratio_Analyst": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 2.03,
+      "avgFitness": 1.543,
+      "avgTurnover": 0.185,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "SupplyChain_Network": {
+      "total": 18,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.877,
+      "avgFitness": 0.626,
+      "avgTurnover": 0.235,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.01,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Skew_Other": {
+      "total": 26,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.038,
+      "avgSharpe": 1.925,
+      "avgFitness": 2.658,
+      "avgTurnover": 0.11,
+      "avgSelfCorr": 0.697,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "Risk_Beta_Factor": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.213,
+      "avgFitness": 0.14,
+      "avgTurnover": 0.129,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.8,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "CoreRatio_Quality_Rev": {
+      "total": 11,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.091,
+      "avgSharpe": 0.736,
+      "avgFitness": 0.511,
+      "avgTurnover": 0.114,
+      "avgSelfCorr": 0.328,
+      "maxSharpe": 1.39,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Skew_Fnd": {
+      "total": 107,
+      "submitted": 14,
+      "rejected": 26,
+      "winRate": 0.131,
+      "avgSharpe": 1.64,
+      "avgFitness": 1.823,
+      "avgTurnover": 0.122,
+      "avgSelfCorr": 0.654,
+      "maxSharpe": 2.74,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 11,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "Fnd_Anl_Rev": {
+      "total": 312,
+      "submitted": 14,
+      "rejected": 238,
+      "winRate": 0.045,
+      "avgSharpe": 1.295,
+      "avgFitness": 1.01,
+      "avgTurnover": 0.2,
+      "avgSelfCorr": 0.634,
+      "maxSharpe": 2.59,
+      "failures": {
+        "PERFORMANCE": 155,
+        "CORRELATION": 73,
+        "TECHNICAL": 2,
+        "PLATFORM": 8
+      }
+    },
+    "Fnd_Social_Rev": {
+      "total": 133,
+      "submitted": 4,
+      "rejected": 117,
+      "winRate": 0.03,
+      "avgSharpe": 1.129,
+      "avgFitness": 0.695,
+      "avgTurnover": 0.226,
+      "avgSelfCorr": 0.683,
+      "maxSharpe": 1.93,
+      "failures": {
+        "PERFORMANCE": 99,
+        "CORRELATION": 15,
+        "TECHNICAL": 1,
+        "PLATFORM": 2
+      }
+    },
+    "VolAdj_Liquidity_Quality": {
+      "total": 34,
+      "submitted": 3,
+      "rejected": 26,
+      "winRate": 0.088,
+      "avgSharpe": 1.311,
+      "avgFitness": 1.139,
+      "avgTurnover": 0.16,
+      "avgSelfCorr": 0.631,
+      "maxSharpe": 2.8,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 12,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IV_Term_VRP": {
+      "total": 6,
+      "submitted": 0,
+      "rejected": 5,
+      "winRate": 0,
+      "avgSharpe": -0.433,
+      "avgFitness": -0.282,
+      "avgTurnover": 0.109,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.11,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 5
+      }
+    },
+    "Momentum_Reversal_Quality": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 16,
+      "winRate": 0,
+      "avgSharpe": 0.28,
+      "avgFitness": 0.138,
+      "avgTurnover": 0.16,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.48,
+      "failures": {
+        "PERFORMANCE": 16,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  },
+  "neutralizations": {
+    "SUBINDUSTRY": {
+      "total": 531,
+      "submitted": 42,
+      "rejected": 274,
+      "winRate": 0.079,
+      "avgSharpe": 1.223,
+      "avgFitness": 1.041,
+      "avgTurnover": 0.181,
+      "avgSelfCorr": 0.589,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 194,
+        "CORRELATION": 70,
+        "TECHNICAL": 1,
+        "PLATFORM": 9
+      }
+    },
+    "INDUSTRY": {
+      "total": 369,
+      "submitted": 15,
+      "rejected": 240,
+      "winRate": 0.041,
+      "avgSharpe": 1.011,
+      "avgFitness": 0.758,
+      "avgTurnover": 0.193,
+      "avgSelfCorr": 0.716,
+      "maxSharpe": 2.82,
+      "failures": {
+        "PERFORMANCE": 198,
+        "CORRELATION": 34,
+        "TECHNICAL": 1,
+        "PLATFORM": 7
+      }
+    },
+    "SECTOR": {
+      "total": 117,
+      "submitted": 0,
+      "rejected": 112,
+      "winRate": 0,
+      "avgSharpe": 1.201,
+      "avgFitness": 1,
+      "avgTurnover": 0.199,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.08,
+      "failures": {
+        "PERFORMANCE": 61,
+        "CORRELATION": 44,
+        "TECHNICAL": 2,
+        "PLATFORM": 5
+      }
+    },
+    "MARKET": {
+      "total": 37,
+      "submitted": 0,
+      "rejected": 29,
+      "winRate": 0,
+      "avgSharpe": 0.864,
+      "avgFitness": 0.698,
+      "avgTurnover": 0.215,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.62,
+      "failures": {
+        "PERFORMANCE": 29,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "NONE": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.86,
+      "avgFitness": 1.19,
+      "avgTurnover": 0.218,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.86,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  },
+  "decays": {
+    "0": {
+      "total": 69,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.029,
+      "avgSharpe": 1.21,
+      "avgFitness": 1.449,
+      "avgTurnover": 0.115,
+      "avgSelfCorr": 0.594,
+      "maxSharpe": 2.92,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "4": {
+      "total": 147,
+      "submitted": 29,
+      "rejected": 10,
+      "winRate": 0.197,
+      "avgSharpe": 1.51,
+      "avgFitness": 1.463,
+      "avgTurnover": 0.176,
+      "avgSelfCorr": 0.584,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 10,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "5": {
+      "total": 802,
+      "submitted": 24,
+      "rejected": 621,
+      "winRate": 0.03,
+      "avgSharpe": 1.058,
+      "avgFitness": 0.79,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": 0.691,
+      "maxSharpe": 2.82,
+      "failures": {
+        "PERFORMANCE": 462,
+        "CORRELATION": 137,
+        "TECHNICAL": 4,
+        "PLATFORM": 18
+      }
+    },
+    "6": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.206,
+      "avgFitness": 0.864,
+      "avgTurnover": 0.29,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "8": {
+      "total": 24,
+      "submitted": 0,
+      "rejected": 24,
+      "winRate": 0,
+      "avgSharpe": 0.988,
+      "avgFitness": 0.631,
+      "avgTurnover": 0.196,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.33,
+      "failures": {
+        "PERFORMANCE": 20,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 3
+      }
+    },
+    "9": {
+      "total": 1,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 1,
+      "avgSharpe": 1.51,
+      "avgFitness": 1.03,
+      "avgTurnover": 0.55,
+      "avgSelfCorr": 0,
+      "maxSharpe": 1.51,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "10": {
+      "total": 7,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.143,
+      "avgSharpe": 1.407,
+      "avgFitness": 0.943,
+      "avgTurnover": 0.299,
+      "avgSelfCorr": 0.694,
+      "maxSharpe": 1.73,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  },
+  "operators": {
+    "group_rank": {
+      "total": 49,
+      "submitted": 0,
+      "rejected": 39,
+      "winRate": 0,
+      "avgSharpe": 0.582,
+      "avgFitness": 0.457,
+      "avgTurnover": 0.142,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.04,
+      "failures": {
+        "PERFORMANCE": 29,
+        "CORRELATION": 10,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_delta": {
+      "total": 154,
+      "submitted": 4,
+      "rejected": 107,
+      "winRate": 0.026,
+      "avgSharpe": 1.176,
+      "avgFitness": 0.867,
+      "avgTurnover": 0.234,
+      "avgSelfCorr": 0.543,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 73,
+        "CORRELATION": 33,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "ts_backfill": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.42,
+      "avgFitness": -0.07,
+      "avgTurnover": 0.37,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.42,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "vec_avg": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.42,
+      "avgFitness": -0.07,
+      "avgTurnover": 0.37,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.42,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "abs": {
+      "total": 14,
+      "submitted": 3,
+      "rejected": 1,
+      "winRate": 0.214,
+      "avgSharpe": 1.881,
+      "avgFitness": 1.929,
+      "avgTurnover": 0.124,
+      "avgSelfCorr": 0.383,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_decay_linear": {
+      "total": 579,
+      "submitted": 38,
+      "rejected": 333,
+      "winRate": 0.066,
+      "avgSharpe": 1.063,
+      "avgFitness": 0.96,
+      "avgTurnover": 0.151,
+      "avgSelfCorr": 0.641,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 266,
+        "CORRELATION": 53,
+        "TECHNICAL": 1,
+        "PLATFORM": 13
+      }
+    },
+    "ts_mean": {
+      "total": 561,
+      "submitted": 35,
+      "rejected": 344,
+      "winRate": 0.062,
+      "avgSharpe": 1.183,
+      "avgFitness": 1.019,
+      "avgTurnover": 0.178,
+      "avgSelfCorr": 0.657,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 265,
+        "CORRELATION": 64,
+        "TECHNICAL": 2,
+        "PLATFORM": 13
+      }
+    },
+    "rank": {
+      "total": 1014,
+      "submitted": 55,
+      "rejected": 645,
+      "winRate": 0.054,
+      "avgSharpe": 1.144,
+      "avgFitness": 0.928,
+      "avgTurnover": 0.188,
+      "avgSelfCorr": 0.636,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 482,
+        "CORRELATION": 138,
+        "TECHNICAL": 4,
+        "PLATFORM": 21
+      }
+    },
+    "zscore": {
+      "total": 167,
+      "submitted": 18,
+      "rejected": 40,
+      "winRate": 0.108,
+      "avgSharpe": 1.609,
+      "avgFitness": 1.8,
+      "avgTurnover": 0.137,
+      "avgSelfCorr": 0.672,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 16,
+        "CORRELATION": 15,
+        "TECHNICAL": 0,
+        "PLATFORM": 9
+      }
+    },
+    "ts_zscore": {
+      "total": 155,
+      "submitted": 5,
+      "rejected": 129,
+      "winRate": 0.032,
+      "avgSharpe": 0.98,
+      "avgFitness": 0.734,
+      "avgTurnover": 0.163,
+      "avgSelfCorr": 0.667,
+      "maxSharpe": 2,
+      "failures": {
+        "PERFORMANCE": 110,
+        "CORRELATION": 18,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "ts_rank": {
+      "total": 121,
+      "submitted": 2,
+      "rejected": 88,
+      "winRate": 0.017,
+      "avgSharpe": 0.976,
+      "avgFitness": 0.748,
+      "avgTurnover": 0.138,
+      "avgSelfCorr": 0.507,
+      "maxSharpe": 2.07,
+      "failures": {
+        "PERFORMANCE": 78,
+        "CORRELATION": 8,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "ts_corr": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.533,
+      "avgFitness": 0.147,
+      "avgTurnover": 0.329,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.86,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "vec_sum": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.263,
+      "avgFitness": 0.254,
+      "avgTurnover": 0.516,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_sum": {
+      "total": 122,
+      "submitted": 5,
+      "rejected": 98,
+      "winRate": 0.041,
+      "avgSharpe": 1.126,
+      "avgFitness": 0.843,
+      "avgTurnover": 0.198,
+      "avgSelfCorr": 0.656,
+      "maxSharpe": 2.19,
+      "failures": {
+        "PERFORMANCE": 67,
+        "CORRELATION": 30,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "trade_when": {
+      "total": 17,
+      "submitted": 4,
+      "rejected": 0,
+      "winRate": 0.235,
+      "avgSharpe": 1.87,
+      "avgFitness": 2.376,
+      "avgTurnover": 0.139,
+      "avgSelfCorr": 0.647,
+      "maxSharpe": 2.96,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_std_dev": {
+      "total": 43,
+      "submitted": 4,
+      "rejected": 26,
+      "winRate": 0.093,
+      "avgSharpe": 1.492,
+      "avgFitness": 1.561,
+      "avgTurnover": 0.143,
+      "avgSelfCorr": 0.647,
+      "maxSharpe": 2.96,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 12,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "winsorize": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.91,
+      "avgFitness": 2.4,
+      "avgTurnover": 0.074,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.91,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_av_diff": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.33,
+      "avgFitness": 0.14,
+      "avgTurnover": 0.072,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.33,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "log": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.55,
+      "avgFitness": 0.12,
+      "avgTurnover": 0.367,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.55,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  },
+  "windows": {
+    "1": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.94,
+      "avgFitness": 0.9,
+      "avgTurnover": 0.857,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.94,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "2": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.277,
+      "avgFitness": 0.597,
+      "avgTurnover": 0.475,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "3": {
+      "total": 157,
+      "submitted": 10,
+      "rejected": 112,
+      "winRate": 0.064,
+      "avgSharpe": 1.443,
+      "avgFitness": 1.195,
+      "avgTurnover": 0.214,
+      "avgSelfCorr": 0.649,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 71,
+        "CORRELATION": 39,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "5": {
+      "total": 655,
+      "submitted": 40,
+      "rejected": 394,
+      "winRate": 0.061,
+      "avgSharpe": 1.096,
+      "avgFitness": 0.954,
+      "avgTurnover": 0.162,
+      "avgSelfCorr": 0.639,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 299,
+        "CORRELATION": 81,
+        "TECHNICAL": 2,
+        "PLATFORM": 12
+      }
+    },
+    "6": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.55,
+      "avgFitness": 0.12,
+      "avgTurnover": 0.367,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.55,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "7": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.29,
+      "avgFitness": -0.09,
+      "avgTurnover": 0.187,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.15,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "8": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 1.1,
+      "avgFitness": 0.868,
+      "avgTurnover": 0.108,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.56,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "10": {
+      "total": 321,
+      "submitted": 11,
+      "rejected": 261,
+      "winRate": 0.034,
+      "avgSharpe": 0.961,
+      "avgFitness": 0.66,
+      "avgTurnover": 0.204,
+      "avgSelfCorr": 0.671,
+      "maxSharpe": 2.79,
+      "failures": {
+        "PERFORMANCE": 223,
+        "CORRELATION": 32,
+        "TECHNICAL": 2,
+        "PLATFORM": 4
+      }
+    },
+    "15": {
+      "total": 4,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.998,
+      "avgFitness": 1.875,
+      "avgTurnover": 0.131,
+      "avgSelfCorr": 0.785,
+      "maxSharpe": 2.3,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "20": {
+      "total": 217,
+      "submitted": 6,
+      "rejected": 161,
+      "winRate": 0.028,
+      "avgSharpe": 1.086,
+      "avgFitness": 0.881,
+      "avgTurnover": 0.162,
+      "avgSelfCorr": 0.672,
+      "maxSharpe": 2.96,
+      "failures": {
+        "PERFORMANCE": 127,
+        "CORRELATION": 32,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "22": {
+      "total": 58,
+      "submitted": 7,
+      "rejected": 7,
+      "winRate": 0.121,
+      "avgSharpe": 1.569,
+      "avgFitness": 1.798,
+      "avgTurnover": 0.115,
+      "avgSelfCorr": 0.639,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "25": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.17,
+      "avgFitness": 0.04,
+      "avgTurnover": 0.185,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.17,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "30": {
+      "total": 4,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.25,
+      "avgSharpe": 2.27,
+      "avgFitness": 2.965,
+      "avgTurnover": 0.058,
+      "avgSelfCorr": 0.55,
+      "maxSharpe": 2.92,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "44": {
+      "total": 47,
+      "submitted": 3,
+      "rejected": 0,
+      "winRate": 0.064,
+      "avgSharpe": 1.719,
+      "avgFitness": 2.258,
+      "avgTurnover": 0.06,
+      "avgSelfCorr": 0.554,
+      "maxSharpe": 2.96,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "60": {
+      "total": 116,
+      "submitted": 1,
+      "rejected": 100,
+      "winRate": 0.009,
+      "avgSharpe": 0.819,
+      "avgFitness": 0.617,
+      "avgTurnover": 0.138,
+      "avgSelfCorr": 0.686,
+      "maxSharpe": 1.5,
+      "failures": {
+        "PERFORMANCE": 91,
+        "CORRELATION": 8,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "63": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.67,
+      "avgFitness": 0.325,
+      "avgTurnover": 0.154,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.06,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "120": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.38,
+      "avgFitness": 0.11,
+      "avgTurnover": 0.051,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "250": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.99,
+      "avgFitness": 1.13,
+      "avgTurnover": 0.03,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "252": {
+      "total": 11,
+      "submitted": 1,
+      "rejected": 2,
+      "winRate": 0.091,
+      "avgSharpe": 0.515,
+      "avgFitness": 0.405,
+      "avgTurnover": 0.048,
+      "avgSelfCorr": 0.328,
+      "maxSharpe": 1.39,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  },
+  "fields": {
+    "capex": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.625,
+      "avgFitness": -0.265,
+      "avgTurnover": 0.023,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.39,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "assets": {
+      "total": 85,
+      "submitted": 6,
+      "rejected": 54,
+      "winRate": 0.071,
+      "avgSharpe": 0.908,
+      "avgFitness": 0.77,
+      "avgTurnover": 0.113,
+      "avgSelfCorr": 0.551,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 46,
+        "CORRELATION": 8,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "sales": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 0.043,
+      "avgFitness": 0.02,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "cogs": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.38,
+      "avgFitness": 0.11,
+      "avgTurnover": 0.051,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "cashflow_op": {
+      "total": 21,
+      "submitted": 1,
+      "rejected": 5,
+      "winRate": 0.048,
+      "avgSharpe": 0.698,
+      "avgFitness": 0.574,
+      "avgTurnover": 0.117,
+      "avgSelfCorr": 0.615,
+      "maxSharpe": 1.57,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "operating_income": {
+      "total": 14,
+      "submitted": 1,
+      "rejected": 3,
+      "winRate": 0.071,
+      "avgSharpe": 0.966,
+      "avgFitness": 0.905,
+      "avgTurnover": 0.076,
+      "avgSelfCorr": 0.328,
+      "maxSharpe": 2.09,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_ady_mean": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.42,
+      "avgFitness": -0.07,
+      "avgTurnover": 0.37,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.42,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "retained_earnings": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.03,
+      "avgFitness": 0,
+      "avgTurnover": 0.031,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.03,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "close": {
+      "total": 890,
+      "submitted": 46,
+      "rejected": 607,
+      "winRate": 0.052,
+      "avgSharpe": 1.156,
+      "avgFitness": 0.922,
+      "avgTurnover": 0.192,
+      "avgSelfCorr": 0.634,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 453,
+        "CORRELATION": 132,
+        "TECHNICAL": 4,
+        "PLATFORM": 18
+      }
+    },
+    "volume": {
+      "total": 39,
+      "submitted": 2,
+      "rejected": 27,
+      "winRate": 0.051,
+      "avgSharpe": 1.31,
+      "avgFitness": 1.007,
+      "avgTurnover": 0.229,
+      "avgSelfCorr": 0.606,
+      "maxSharpe": 2.37,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 13,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_buzz_bfl": {
+      "total": 31,
+      "submitted": 1,
+      "rejected": 28,
+      "winRate": 0.032,
+      "avgSharpe": 0.429,
+      "avgFitness": 0.364,
+      "avgTurnover": 0.183,
+      "avgSelfCorr": 0.681,
+      "maxSharpe": 1.66,
+      "failures": {
+        "PERFORMANCE": 23,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "returns": {
+      "total": 282,
+      "submitted": 18,
+      "rejected": 209,
+      "winRate": 0.064,
+      "avgSharpe": 1.033,
+      "avgFitness": 0.839,
+      "avgTurnover": 0.201,
+      "avgSelfCorr": 0.608,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 153,
+        "CORRELATION": 54,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "pv13_com_page_rank": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 6,
+      "winRate": 0,
+      "avgSharpe": 1.212,
+      "avgFitness": 0.919,
+      "avgTurnover": 0.149,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.83,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_call_90": {
+      "total": 36,
+      "submitted": 5,
+      "rejected": 4,
+      "winRate": 0.139,
+      "avgSharpe": 1.715,
+      "avgFitness": 1.994,
+      "avgTurnover": 0.154,
+      "avgSelfCorr": 0.674,
+      "maxSharpe": 2.89,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 3
+      }
+    },
+    "implied_volatility_put_90": {
+      "total": 35,
+      "submitted": 5,
+      "rejected": 3,
+      "winRate": 0.143,
+      "avgSharpe": 1.78,
+      "avgFitness": 2.064,
+      "avgTurnover": 0.156,
+      "avgSelfCorr": 0.674,
+      "maxSharpe": 2.89,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "mean_composite_sentiment_score": {
+      "total": 20,
+      "submitted": 0,
+      "rejected": 12,
+      "winRate": 0,
+      "avgSharpe": 0.888,
+      "avgFitness": 0.562,
+      "avgTurnover": 0.193,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.54,
+      "failures": {
+        "PERFORMANCE": 11,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_earnings_evaluation_sentiment": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 1.128,
+      "avgFitness": 0.789,
+      "avgTurnover": 0.183,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_social_value_fast_d1": {
+      "total": 53,
+      "submitted": 3,
+      "rejected": 23,
+      "winRate": 0.057,
+      "avgSharpe": 1.237,
+      "avgFitness": 0.863,
+      "avgTurnover": 0.21,
+      "avgSelfCorr": 0.725,
+      "maxSharpe": 2.35,
+      "failures": {
+        "PERFORMANCE": 22,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "scl12_sentiment": {
+      "total": 14,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 0.987,
+      "avgFitness": 0.509,
+      "avgTurnover": 0.224,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 12,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "snt_value": {
+      "total": 15,
+      "submitted": 0,
+      "rejected": 14,
+      "winRate": 0,
+      "avgSharpe": 1.148,
+      "avgFitness": 0.706,
+      "avgTurnover": 0.246,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 3,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "vwap": {
+      "total": 260,
+      "submitted": 5,
+      "rejected": 210,
+      "winRate": 0.019,
+      "avgSharpe": 1.062,
+      "avgFitness": 0.72,
+      "avgTurnover": 0.209,
+      "avgSelfCorr": 0.666,
+      "maxSharpe": 2.4,
+      "failures": {
+        "PERFORMANCE": 175,
+        "CORRELATION": 23,
+        "TECHNICAL": 1,
+        "PLATFORM": 11
+      }
+    },
+    "snt_buzz_ret": {
+      "total": 31,
+      "submitted": 0,
+      "rejected": 30,
+      "winRate": 0,
+      "avgSharpe": 0.932,
+      "avgFitness": 0.525,
+      "avgTurnover": 0.222,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 29,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_150": {
+      "total": 14,
+      "submitted": 1,
+      "rejected": 4,
+      "winRate": 0.071,
+      "avgSharpe": 1.674,
+      "avgFitness": 1.759,
+      "avgTurnover": 0.132,
+      "avgSelfCorr": 0.744,
+      "maxSharpe": 2.44,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_150": {
+      "total": 14,
+      "submitted": 1,
+      "rejected": 4,
+      "winRate": 0.071,
+      "avgSharpe": 1.674,
+      "avgFitness": 1.759,
+      "avgTurnover": 0.132,
+      "avgSelfCorr": 0.744,
+      "maxSharpe": 2.44,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_social_value": {
+      "total": 32,
+      "submitted": 3,
+      "rejected": 20,
+      "winRate": 0.094,
+      "avgSharpe": 1.197,
+      "avgFitness": 0.827,
+      "avgTurnover": 0.188,
+      "avgSelfCorr": 0.682,
+      "maxSharpe": 2.02,
+      "failures": {
+        "PERFORMANCE": 15,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_720": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 1.213,
+      "avgFitness": 0.99,
+      "avgTurnover": 0.155,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_720": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 1.213,
+      "avgFitness": 0.99,
+      "avgTurnover": 0.155,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_60": {
+      "total": 34,
+      "submitted": 3,
+      "rejected": 6,
+      "winRate": 0.088,
+      "avgSharpe": 1.671,
+      "avgFitness": 1.873,
+      "avgTurnover": 0.115,
+      "avgSelfCorr": 0.582,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_put_60": {
+      "total": 32,
+      "submitted": 3,
+      "rejected": 5,
+      "winRate": 0.094,
+      "avgSharpe": 1.813,
+      "avgFitness": 2.017,
+      "avgTurnover": 0.116,
+      "avgSelfCorr": 0.582,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_social_volume": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.685,
+      "avgFitness": 0.565,
+      "avgTurnover": 0.189,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.77,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_30": {
+      "total": 20,
+      "submitted": 2,
+      "rejected": 7,
+      "winRate": 0.1,
+      "avgSharpe": 1.33,
+      "avgFitness": 1.229,
+      "avgTurnover": 0.17,
+      "avgSelfCorr": 0.804,
+      "maxSharpe": 2.13,
+      "failures": {
+        "PERFORMANCE": 5,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "implied_volatility_put_30": {
+      "total": 20,
+      "submitted": 2,
+      "rejected": 7,
+      "winRate": 0.1,
+      "avgSharpe": 1.349,
+      "avgFitness": 1.24,
+      "avgTurnover": 0.171,
+      "avgSelfCorr": 0.804,
+      "maxSharpe": 2.13,
+      "failures": {
+        "PERFORMANCE": 5,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "implied_volatility_call_360": {
+      "total": 10,
+      "submitted": 1,
+      "rejected": 3,
+      "winRate": 0.1,
+      "avgSharpe": 1.104,
+      "avgFitness": 1.123,
+      "avgTurnover": 0.148,
+      "avgSelfCorr": 0.61,
+      "maxSharpe": 2.36,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_360": {
+      "total": 9,
+      "submitted": 1,
+      "rejected": 3,
+      "winRate": 0.111,
+      "avgSharpe": 1.347,
+      "avgFitness": 1.339,
+      "avgTurnover": 0.149,
+      "avgSelfCorr": 0.61,
+      "maxSharpe": 2.36,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_180": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 6,
+      "winRate": 0,
+      "avgSharpe": 1.275,
+      "avgFitness": 1.457,
+      "avgTurnover": 0.113,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.83,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_put_180": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 6,
+      "winRate": 0,
+      "avgSharpe": 1.31,
+      "avgFitness": 1.476,
+      "avgTurnover": 0.113,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.83,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_call_10": {
+      "total": 13,
+      "submitted": 2,
+      "rejected": 2,
+      "winRate": 0.154,
+      "avgSharpe": 1.524,
+      "avgFitness": 1.549,
+      "avgTurnover": 0.152,
+      "avgSelfCorr": 0.603,
+      "maxSharpe": 2.02,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_10": {
+      "total": 12,
+      "submitted": 2,
+      "rejected": 2,
+      "winRate": 0.167,
+      "avgSharpe": 1.637,
+      "avgFitness": 1.677,
+      "avgTurnover": 0.135,
+      "avgSelfCorr": 0.603,
+      "maxSharpe": 2.02,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_social_volume_fast_d1": {
+      "total": 42,
+      "submitted": 0,
+      "rejected": 40,
+      "winRate": 0,
+      "avgSharpe": 0.926,
+      "avgFitness": 0.587,
+      "avgTurnover": 0.2,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.61,
+      "failures": {
+        "PERFORMANCE": 33,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "enterprise_value": {
+      "total": 52,
+      "submitted": 2,
+      "rejected": 32,
+      "winRate": 0.038,
+      "avgSharpe": 0.84,
+      "avgFitness": 0.727,
+      "avgTurnover": 0.134,
+      "avgSelfCorr": 0.491,
+      "maxSharpe": 2.14,
+      "failures": {
+        "PERFORMANCE": 32,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_ptpr_flag": {
+      "total": 25,
+      "submitted": 4,
+      "rejected": 0,
+      "winRate": 0.16,
+      "avgSharpe": 1.791,
+      "avgFitness": 1.586,
+      "avgTurnover": 0.177,
+      "avgSelfCorr": 0.647,
+      "maxSharpe": 2.4,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_newqv1300_dpactq": {
+      "total": 14,
+      "submitted": 3,
+      "rejected": 0,
+      "winRate": 0.214,
+      "avgSharpe": 1.537,
+      "avgFitness": 1.599,
+      "avgTurnover": 0.207,
+      "avgSelfCorr": 0.65,
+      "maxSharpe": 2.66,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "sales_estimate_count_quarterly": {
+      "total": 8,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.25,
+      "avgSharpe": 1.58,
+      "avgFitness": 1.304,
+      "avgTurnover": 0.114,
+      "avgSelfCorr": 0.594,
+      "maxSharpe": 2.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "pv13_com_rk_au": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.886,
+      "avgFitness": 0.663,
+      "avgTurnover": 0.296,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.01,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_20": {
+      "total": 11,
+      "submitted": 1,
+      "rejected": 3,
+      "winRate": 0.091,
+      "avgSharpe": 1.778,
+      "avgFitness": 1.838,
+      "avgTurnover": 0.188,
+      "avgSelfCorr": 0.789,
+      "maxSharpe": 2.55,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_put_20": {
+      "total": 12,
+      "submitted": 1,
+      "rejected": 4,
+      "winRate": 0.083,
+      "avgSharpe": 1.614,
+      "avgFitness": 1.68,
+      "avgTurnover": 0.181,
+      "avgSelfCorr": 0.789,
+      "maxSharpe": 2.55,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "unsystematic_risk_last_90_days": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.41,
+      "avgFitness": 1.08,
+      "avgTurnover": 0.284,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.41,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "unsystematic_risk_last_360_days": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.277,
+      "avgFitness": 0.157,
+      "avgTurnover": 0.13,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "correlation_last_60_days_spy": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.8,
+      "avgFitness": 0.57,
+      "avgTurnover": 0.15,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.8,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "pv13_custretsig_retsig": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.334,
+      "avgFitness": 0.212,
+      "avgTurnover": 0.223,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.26,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cshtr": {
+      "total": 9,
+      "submitted": 3,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.704,
+      "avgFitness": 1.728,
+      "avgTurnover": 0.106,
+      "avgSelfCorr": 0.556,
+      "maxSharpe": 2.44,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_netdebt_flag": {
+      "total": 17,
+      "submitted": 6,
+      "rejected": 0,
+      "winRate": 0.353,
+      "avgSharpe": 1.823,
+      "avgFitness": 1.84,
+      "avgTurnover": 0.157,
+      "avgSelfCorr": 0.535,
+      "maxSharpe": 2.73,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_epsr_flag": {
+      "total": 49,
+      "submitted": 0,
+      "rejected": 28,
+      "winRate": 0,
+      "avgSharpe": 0.85,
+      "avgFitness": 0.576,
+      "avgTurnover": 0.192,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.94,
+      "failures": {
+        "PERFORMANCE": 27,
+        "CORRELATION": 0,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dlto": {
+      "total": 17,
+      "submitted": 4,
+      "rejected": 0,
+      "winRate": 0.235,
+      "avgSharpe": 1.627,
+      "avgFitness": 1.688,
+      "avgTurnover": 0.132,
+      "avgSelfCorr": 0.529,
+      "maxSharpe": 2.52,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_equity_sentiment_score": {
+      "total": 14,
+      "submitted": 0,
+      "rejected": 11,
+      "winRate": 0,
+      "avgSharpe": 1.042,
+      "avgFitness": 0.722,
+      "avgTurnover": 0.15,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.64,
+      "failures": {
+        "PERFORMANCE": 8,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "rel_ret_cust": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.46,
+      "avgFitness": 0.89,
+      "avgTurnover": 0.273,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.04,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ebitda": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.761,
+      "avgFitness": 0.69,
+      "avgTurnover": 0.133,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.66,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_acox": {
+      "total": 9,
+      "submitted": 0,
+      "rejected": 7,
+      "winRate": 0,
+      "avgSharpe": 1.296,
+      "avgFitness": 1.042,
+      "avgTurnover": 0.178,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.14,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_call_1080": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.727,
+      "avgFitness": 1.84,
+      "avgTurnover": 0.164,
+      "avgSelfCorr": 0.896,
+      "maxSharpe": 2.27,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_1080": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.727,
+      "avgFitness": 1.84,
+      "avgTurnover": 0.164,
+      "avgSelfCorr": 0.896,
+      "maxSharpe": 2.27,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd2_dfdtxasoprlcarryfwd": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.98,
+      "avgFitness": 0.735,
+      "avgTurnover": 0.215,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.21,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_capxv": {
+      "total": 9,
+      "submitted": 1,
+      "rejected": 7,
+      "winRate": 0.111,
+      "avgSharpe": 1.481,
+      "avgFitness": 1.153,
+      "avgTurnover": 0.205,
+      "avgSelfCorr": 0.681,
+      "maxSharpe": 1.92,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_newqv1300_msaq": {
+      "total": 3,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.667,
+      "avgSharpe": 1.853,
+      "avgFitness": 1.507,
+      "avgTurnover": 0.185,
+      "avgSelfCorr": 0.682,
+      "maxSharpe": 2.87,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_pstkrv": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.025,
+      "avgFitness": 0.74,
+      "avgTurnover": 0.18,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.36,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_txw": {
+      "total": 4,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.25,
+      "avgSharpe": 0.693,
+      "avgFitness": 0.68,
+      "avgTurnover": 0.118,
+      "avgSelfCorr": 0.61,
+      "maxSharpe": 1.51,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_acodo": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 6,
+      "winRate": 0,
+      "avgSharpe": 1.119,
+      "avgFitness": 0.93,
+      "avgTurnover": 0.183,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_cptmfmq_dlttq": {
+      "total": 2,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.865,
+      "avgFitness": 1.775,
+      "avgTurnover": 0.175,
+      "avgSelfCorr": 0.929,
+      "maxSharpe": 2.03,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_newqv1300_ppegtq": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 2.06,
+      "avgFitness": 2.29,
+      "avgTurnover": 0.209,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.55,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "min_adjusted_net_income_guidance": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.483,
+      "avgFitness": 1.197,
+      "avgTurnover": 0.179,
+      "avgSelfCorr": 0.722,
+      "maxSharpe": 2.11,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ebit": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.89,
+      "avgFitness": 0.646,
+      "avgTurnover": 0.143,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.18,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_mean_180": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.24,
+      "avgFitness": 0.11,
+      "avgTurnover": 0.095,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.34,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_mean_30": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.34,
+      "avgFitness": 0.18,
+      "avgTurnover": 0.154,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.34,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "historical_volatility_60": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.1,
+      "avgFitness": -0.065,
+      "avgTurnover": 0.104,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.14,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_mean_60": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.1,
+      "avgFitness": -0.065,
+      "avgTurnover": 0.104,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.14,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "debt": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.06,
+      "avgFitness": 0.02,
+      "avgTurnover": 0.035,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.06,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_120": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.811,
+      "avgFitness": 1.959,
+      "avgTurnover": 0.065,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.82,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_120": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.811,
+      "avgFitness": 1.959,
+      "avgTurnover": 0.065,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.82,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "analyst_revision_rank_derivative": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.196,
+      "avgFitness": 0.572,
+      "avgTurnover": 0.077,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.82,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "relative_valuation_rank_derivative": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.59,
+      "avgFitness": -0.367,
+      "avgTurnover": 0.11,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.25,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "correlation_last_90_days_spy": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.65,
+      "avgFitness": -0.42,
+      "avgTurnover": 0.105,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.65,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "cashflow_efficiency_rank_derivative": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.354,
+      "avgFitness": -0.236,
+      "avgTurnover": 0.069,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.86,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "earnings_certainty_rank_derivative": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.02,
+      "avgFitness": -0.016,
+      "avgTurnover": 0.087,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.98,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "multi_factor_acceleration_score_derivative": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.11,
+      "avgFitness": -0.03,
+      "avgTurnover": 0.12,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.11,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "growth_potential_rank_derivative": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.11,
+      "avgFitness": -0.03,
+      "avgTurnover": 0.12,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.11,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_itci": {
+      "total": 38,
+      "submitted": 9,
+      "rejected": 0,
+      "winRate": 0.237,
+      "avgSharpe": 1.846,
+      "avgFitness": 1.847,
+      "avgTurnover": 0.145,
+      "avgSelfCorr": 0.531,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_drlt": {
+      "total": 33,
+      "submitted": 10,
+      "rejected": 0,
+      "winRate": 0.303,
+      "avgSharpe": 1.888,
+      "avgFitness": 1.837,
+      "avgTurnover": 0.099,
+      "avgSelfCorr": 0.558,
+      "maxSharpe": 2.87,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_fopo": {
+      "total": 31,
+      "submitted": 3,
+      "rejected": 0,
+      "winRate": 0.097,
+      "avgSharpe": 1.561,
+      "avgFitness": 1.504,
+      "avgTurnover": 0.119,
+      "avgSelfCorr": 0.633,
+      "maxSharpe": 2.49,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_news_impact_projection": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.263,
+      "avgFitness": 0.222,
+      "avgTurnover": 0.216,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.07,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_bvps_flag": {
+      "total": 58,
+      "submitted": 5,
+      "rejected": 32,
+      "winRate": 0.086,
+      "avgSharpe": 1.643,
+      "avgFitness": 1.484,
+      "avgTurnover": 0.182,
+      "avgSelfCorr": 0.625,
+      "maxSharpe": 2.96,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 18,
+        "TECHNICAL": 1,
+        "PLATFORM": 4
+      }
+    },
+    "fnd6_acdo": {
+      "total": 20,
+      "submitted": 3,
+      "rejected": 0,
+      "winRate": 0.15,
+      "avgSharpe": 1.677,
+      "avgFitness": 1.456,
+      "avgTurnover": 0.202,
+      "avgSelfCorr": 0.669,
+      "maxSharpe": 2.5,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_ivaco": {
+      "total": 21,
+      "submitted": 7,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.816,
+      "avgFitness": 1.429,
+      "avgTurnover": 0.11,
+      "avgSelfCorr": 0.595,
+      "maxSharpe": 2.87,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_fate": {
+      "total": 12,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.083,
+      "avgSharpe": 1.707,
+      "avgFitness": 1.641,
+      "avgTurnover": 0.18,
+      "avgSelfCorr": 0.631,
+      "maxSharpe": 2.25,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_drc": {
+      "total": 9,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.111,
+      "avgSharpe": 1.183,
+      "avgFitness": 0.909,
+      "avgTurnover": 0.179,
+      "avgSelfCorr": 0.7,
+      "maxSharpe": 2.54,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd1q": {
+      "total": 5,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.2,
+      "avgSharpe": 1.848,
+      "avgFitness": 1.516,
+      "avgTurnover": 0.231,
+      "avgSelfCorr": 0.669,
+      "maxSharpe": 2.27,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_call_270": {
+      "total": 11,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.091,
+      "avgSharpe": 1.921,
+      "avgFitness": 2.549,
+      "avgTurnover": 0.072,
+      "avgSelfCorr": 0.372,
+      "maxSharpe": 2.46,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_put_270": {
+      "total": 11,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.091,
+      "avgSharpe": 1.921,
+      "avgFitness": 2.549,
+      "avgTurnover": 0.072,
+      "avgSelfCorr": 0.372,
+      "maxSharpe": 2.46,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_cfi_flag": {
+      "total": 29,
+      "submitted": 3,
+      "rejected": 22,
+      "winRate": 0.103,
+      "avgSharpe": 1.168,
+      "avgFitness": 0.947,
+      "avgTurnover": 0.198,
+      "avgSelfCorr": 0.579,
+      "maxSharpe": 2.08,
+      "failures": {
+        "PERFORMANCE": 17,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accrued_liabilities_total": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 0.657,
+      "avgFitness": 0.63,
+      "avgTurnover": 0.123,
+      "avgSelfCorr": 0.7,
+      "maxSharpe": 1.68,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "allocated_sbp_expense_total": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.153,
+      "avgFitness": 0.06,
+      "avgTurnover": 0.188,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.9,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "adj_net_income_avg": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.167,
+      "avgFitness": 0.06,
+      "avgTurnover": 0.075,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.28,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "actual_sales_value_quarterly": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.07,
+      "avgFitness": 0.04,
+      "avgTurnover": 0.039,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.28,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "actual_eps_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.16,
+      "avgFitness": -0.03,
+      "avgTurnover": 0.322,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "advantageous_position_flag": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.413,
+      "avgFitness": 0.237,
+      "avgTurnover": 0.197,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.08,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_adxqfv110_pu": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.15,
+      "avgFitness": 0.268,
+      "avgTurnover": 0.754,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "adj_net_income_stddev": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.03,
+      "avgFitness": 0.01,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.03,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "actual_eps_value_quarterly": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.095,
+      "avgFitness": 0.025,
+      "avgTurnover": 0.046,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "scl12_buzz": {
+      "total": 49,
+      "submitted": 13,
+      "rejected": 18,
+      "winRate": 0.265,
+      "avgSharpe": 1.641,
+      "avgFitness": 1.382,
+      "avgTurnover": 0.228,
+      "avgSelfCorr": 0.633,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 9,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_adxqfv110_down": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.073,
+      "avgFitness": 0.19,
+      "avgTurnover": 0.98,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_tlcf": {
+      "total": 4,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.25,
+      "avgSharpe": 1.465,
+      "avgFitness": 1.763,
+      "avgTurnover": 0.064,
+      "avgSelfCorr": 0.474,
+      "maxSharpe": 2.52,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "open": {
+      "total": 23,
+      "submitted": 6,
+      "rejected": 0,
+      "winRate": 0.261,
+      "avgSharpe": 1.638,
+      "avgFitness": 1.446,
+      "avgTurnover": 0.292,
+      "avgSelfCorr": 0.621,
+      "maxSharpe": 3.16,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "implied_volatility_mean_120": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.38,
+      "avgFitness": -0.22,
+      "avgTurnover": 0.043,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "historical_volatility_120": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": -0.38,
+      "avgFitness": -0.22,
+      "avgTurnover": 0.043,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.38,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cld2": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.307,
+      "avgFitness": 1.19,
+      "avgTurnover": 0.052,
+      "avgSelfCorr": 0.664,
+      "maxSharpe": 1.54,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "historical_volatility_180": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.14,
+      "avgFitness": 0.04,
+      "avgTurnover": 0.036,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.14,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "equity": {
+      "total": 23,
+      "submitted": 6,
+      "rejected": 0,
+      "winRate": 0.261,
+      "avgSharpe": 1.91,
+      "avgFitness": 1.947,
+      "avgTurnover": 0.084,
+      "avgSelfCorr": 0.551,
+      "maxSharpe": 2.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "forward_price_90": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.907,
+      "avgFitness": 0.58,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.28,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "forward_price_30": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.12,
+      "avgFitness": 0.02,
+      "avgTurnover": 0.228,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.12,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_rd_exp_flag": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.977,
+      "avgFitness": 2.827,
+      "avgTurnover": 0.16,
+      "avgSelfCorr": 0.474,
+      "maxSharpe": 2.66,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "option_breakeven_90": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.23,
+      "avgFitness": 0.09,
+      "avgTurnover": 0.18,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.23,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_gric_flag": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.333,
+      "avgSharpe": 1.233,
+      "avgFitness": 1.233,
+      "avgTurnover": 0.052,
+      "avgSelfCorr": 0.67,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_fatl": {
+      "total": 2,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.98,
+      "avgFitness": 2.31,
+      "avgTurnover": 0.092,
+      "avgSelfCorr": 0.67,
+      "maxSharpe": 2.18,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_ffo_flag": {
+      "total": 35,
+      "submitted": 1,
+      "rejected": 30,
+      "winRate": 0.029,
+      "avgSharpe": 1.173,
+      "avgFitness": 0.909,
+      "avgTurnover": 0.196,
+      "avgSelfCorr": 0.468,
+      "maxSharpe": 2.87,
+      "failures": {
+        "PERFORMANCE": 22,
+        "CORRELATION": 6,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "max_adjusted_net_income_guidance": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 2.08,
+      "avgFitness": 2.46,
+      "avgTurnover": 0.046,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.36,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_netprofit_flag": {
+      "total": 4,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.988,
+      "avgFitness": 1.863,
+      "avgTurnover": 0.115,
+      "avgSelfCorr": 0.663,
+      "maxSharpe": 2.19,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_fcf_flag": {
+      "total": 28,
+      "submitted": 2,
+      "rejected": 23,
+      "winRate": 0.071,
+      "avgSharpe": 1.192,
+      "avgFitness": 0.926,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": 0.653,
+      "maxSharpe": 2.12,
+      "failures": {
+        "PERFORMANCE": 17,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "implied_volatility_mean_skew_360": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.75,
+      "avgFitness": 1.32,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.75,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "news_open_vol": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.927,
+      "avgFitness": 1.497,
+      "avgTurnover": 0.205,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.07,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "std": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.91,
+      "avgFitness": 2.4,
+      "avgTurnover": 0.074,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.91,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "adv20": {
+      "total": 4,
+      "submitted": 2,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.917,
+      "avgFitness": 1.617,
+      "avgTurnover": 0.289,
+      "avgSelfCorr": 0.606,
+      "maxSharpe": 2.37,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_liab_fair_val_l2_q": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.59,
+      "avgFitness": 1.71,
+      "avgTurnover": 0.057,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.59,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_accrued_liab_q": {
+      "total": 5,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.2,
+      "avgSharpe": 1.768,
+      "avgFitness": 1.626,
+      "avgTurnover": 0.194,
+      "avgSelfCorr": 0.46,
+      "maxSharpe": 2.03,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "sales_estimate_count": {
+      "total": 1,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 1,
+      "avgSharpe": 1.76,
+      "avgFitness": 1.49,
+      "avgTurnover": 0.031,
+      "avgSelfCorr": 0.591,
+      "maxSharpe": 1.76,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "historical_volatility_10": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.17,
+      "avgFitness": 0.02,
+      "avgTurnover": 0.36,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.17,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "HYPOTHESIS": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "If": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "the": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "operating": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "income": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "of": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "a": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "company": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "is": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "currently": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "higher": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "than": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "its": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "past": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "year": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "history": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "buy": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "s": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "stock": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "and": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "vice": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "versa": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IMPLEMENTATION": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "Using": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ts_rank": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.26,
+      "avgFitness": 0.15,
+      "avgTurnover": 0.041,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.26,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "to": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "identify": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "current": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "performance": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "compared": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "own": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "using": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fundamental": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "data": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "field": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "HINT": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "TO": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "IMPROVE": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "THE": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ALPHA": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "Rather": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "comparing": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "value": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "directly": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "can": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "calculating": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "ratio": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "that": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "includes": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "moves": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "improve": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "signal": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.63,
+      "avgFitness": 0.38,
+      "avgTurnover": 0.044,
+      "avgSelfCorr": null,
+      "maxSharpe": 1,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "return_assets": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.26,
+      "avgFitness": 0.15,
+      "avgTurnover": 0.041,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.26,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_acqgdwl": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 0.087,
+      "avgFitness": -0.015,
+      "avgTurnover": 0.164,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.84,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "parkinson_volatility_20": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.19,
+      "avgFitness": -0.06,
+      "avgTurnover": 0.103,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.19,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_acqintan": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.676,
+      "avgFitness": 0.447,
+      "avgTurnover": 0.159,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.17,
+      "failures": {
+        "PERFORMANCE": 8,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "parkinson_volatility_60": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.11,
+      "avgFitness": -0.04,
+      "avgTurnover": 0.038,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.11,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_adesinda_curcd": {
+      "total": 8,
+      "submitted": 1,
+      "rejected": 7,
+      "winRate": 0.125,
+      "avgSharpe": 0.703,
+      "avgFitness": 0.554,
+      "avgTurnover": 0.147,
+      "avgSelfCorr": 0.569,
+      "maxSharpe": 1.8,
+      "failures": {
+        "PERFORMANCE": 6,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "historical_volatility_90": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.54,
+      "avgFitness": -0.48,
+      "avgTurnover": 0.082,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.54,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_aldo": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 0.155,
+      "avgFitness": -0.005,
+      "avgTurnover": 0.147,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.85,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 1,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_am": {
+      "total": 9,
+      "submitted": 1,
+      "rejected": 8,
+      "winRate": 0.111,
+      "avgSharpe": 1.283,
+      "avgFitness": 1.091,
+      "avgTurnover": 0.161,
+      "avgSelfCorr": 0.682,
+      "maxSharpe": 1.67,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "anl4_capex_flag": {
+      "total": 25,
+      "submitted": 0,
+      "rejected": 24,
+      "winRate": 0,
+      "avgSharpe": 1.043,
+      "avgFitness": 0.747,
+      "avgTurnover": 0.176,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 20,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_aodo": {
+      "total": 14,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 1.405,
+      "avgFitness": 1.259,
+      "avgTurnover": 0.177,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.86,
+      "failures": {
+        "PERFORMANCE": 6,
+        "CORRELATION": 6,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "anl4_cff_flag": {
+      "total": 31,
+      "submitted": 0,
+      "rejected": 31,
+      "winRate": 0,
+      "avgSharpe": 1.194,
+      "avgFitness": 0.898,
+      "avgTurnover": 0.218,
+      "avgSelfCorr": 0.707,
+      "maxSharpe": 2.06,
+      "failures": {
+        "PERFORMANCE": 17,
+        "CORRELATION": 14,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_aox": {
+      "total": 13,
+      "submitted": 0,
+      "rejected": 12,
+      "winRate": 0,
+      "avgSharpe": 1.431,
+      "avgFitness": 1.303,
+      "avgTurnover": 0.172,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.96,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 8,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_aqc": {
+      "total": 15,
+      "submitted": 0,
+      "rejected": 15,
+      "winRate": 0,
+      "avgSharpe": 0.961,
+      "avgFitness": 0.616,
+      "avgTurnover": 0.199,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.68,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_cfo_flag": {
+      "total": 26,
+      "submitted": 0,
+      "rejected": 22,
+      "winRate": 0,
+      "avgSharpe": 1.059,
+      "avgFitness": 0.804,
+      "avgTurnover": 0.182,
+      "avgSelfCorr": 0.793,
+      "maxSharpe": 1.99,
+      "failures": {
+        "PERFORMANCE": 19,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_aqi": {
+      "total": 13,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 0.663,
+      "avgFitness": 0.433,
+      "avgTurnover": 0.198,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.17,
+      "failures": {
+        "PERFORMANCE": 13,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_ebitda_flag": {
+      "total": 22,
+      "submitted": 1,
+      "rejected": 20,
+      "winRate": 0.045,
+      "avgSharpe": 1.105,
+      "avgFitness": 0.845,
+      "avgTurnover": 0.167,
+      "avgSelfCorr": 0.642,
+      "maxSharpe": 1.77,
+      "failures": {
+        "PERFORMANCE": 15,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_aqs": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.723,
+      "avgFitness": 0.518,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.29,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_epsa_flag": {
+      "total": 33,
+      "submitted": 0,
+      "rejected": 33,
+      "winRate": 0,
+      "avgSharpe": 1.078,
+      "avgFitness": 0.771,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.68,
+      "failures": {
+        "PERFORMANCE": 23,
+        "CORRELATION": 10,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_beta": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.831,
+      "avgFitness": 0.616,
+      "avgTurnover": 0.176,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.97,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_capxs": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": null,
+      "avgFitness": null,
+      "avgTurnover": null,
+      "avgSelfCorr": null,
+      "maxSharpe": null,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "anl4_fcfps_flag": {
+      "total": 23,
+      "submitted": 0,
+      "rejected": 22,
+      "winRate": 0,
+      "avgSharpe": 1.06,
+      "avgFitness": 0.857,
+      "avgTurnover": 0.169,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.75,
+      "failures": {
+        "PERFORMANCE": 15,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "fnd6_caxts": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": null,
+      "avgFitness": null,
+      "avgTurnover": null,
+      "avgSelfCorr": null,
+      "maxSharpe": null,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_ch": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 16,
+      "winRate": 0,
+      "avgSharpe": 1.014,
+      "avgFitness": 0.628,
+      "avgTurnover": 0.223,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.9,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_ceql": {
+      "total": 15,
+      "submitted": 0,
+      "rejected": 15,
+      "winRate": 0,
+      "avgSharpe": 1.066,
+      "avgFitness": 0.698,
+      "avgTurnover": 0.215,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.64,
+      "failures": {
+        "PERFORMANCE": 13,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_ci": {
+      "total": 13,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 0.777,
+      "avgFitness": 0.502,
+      "avgTurnover": 0.201,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.08,
+      "failures": {
+        "PERFORMANCE": 13,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cicurr": {
+      "total": 3,
+      "submitted": 1,
+      "rejected": 2,
+      "winRate": 0.333,
+      "avgSharpe": 1.043,
+      "avgFitness": 0.727,
+      "avgTurnover": 0.23,
+      "avgSelfCorr": 0.685,
+      "maxSharpe": 2.08,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_cibegni": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.934,
+      "avgFitness": 0.611,
+      "avgTurnover": 0.216,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.41,
+      "failures": {
+        "PERFORMANCE": 8,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cidergl": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 1.157,
+      "avgFitness": 0.795,
+      "avgTurnover": 0.211,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.89,
+      "failures": {
+        "PERFORMANCE": 6,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_merger_acquisition_sentiment": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 11,
+      "winRate": 0,
+      "avgSharpe": 1.155,
+      "avgFitness": 0.787,
+      "avgTurnover": 0.18,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.49,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_lctq": {
+      "total": 21,
+      "submitted": 0,
+      "rejected": 21,
+      "winRate": 0,
+      "avgSharpe": 1.223,
+      "avgFitness": 0.948,
+      "avgTurnover": 0.191,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.72,
+      "failures": {
+        "PERFORMANCE": 12,
+        "CORRELATION": 9,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_oibdpq": {
+      "total": 19,
+      "submitted": 0,
+      "rejected": 19,
+      "winRate": 0,
+      "avgSharpe": 0.919,
+      "avgFitness": 0.685,
+      "avgTurnover": 0.19,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.41,
+      "failures": {
+        "PERFORMANCE": 16,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_opepsq": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 16,
+      "winRate": 0,
+      "avgSharpe": 0.772,
+      "avgFitness": 0.499,
+      "avgTurnover": 0.191,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.12,
+      "failures": {
+        "PERFORMANCE": 16,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_saleq": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 16,
+      "winRate": 0,
+      "avgSharpe": 1.298,
+      "avgFitness": 1.086,
+      "avgTurnover": 0.177,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.76,
+      "failures": {
+        "PERFORMANCE": 7,
+        "CORRELATION": 9,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_actq": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.951,
+      "avgFitness": 0.755,
+      "avgTurnover": 0.153,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.25,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_apq": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 11,
+      "winRate": 0,
+      "avgSharpe": 0.996,
+      "avgFitness": 0.71,
+      "avgTurnover": 0.178,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.58,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_atq": {
+      "total": 9,
+      "submitted": 0,
+      "rejected": 8,
+      "winRate": 0,
+      "avgSharpe": 1.023,
+      "avgFitness": 0.79,
+      "avgTurnover": 0.178,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.67,
+      "failures": {
+        "PERFORMANCE": 5,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 2
+      }
+    },
+    "fnd6_cptnewqv1300_ceqq": {
+      "total": 8,
+      "submitted": 0,
+      "rejected": 8,
+      "winRate": 0,
+      "avgSharpe": 0.696,
+      "avgFitness": 0.401,
+      "avgTurnover": 0.17,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.38,
+      "failures": {
+        "PERFORMANCE": 8,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_dlttq": {
+      "total": 12,
+      "submitted": 0,
+      "rejected": 12,
+      "winRate": 0,
+      "avgSharpe": 1.452,
+      "avgFitness": 1.17,
+      "avgTurnover": 0.182,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.93,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 8,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_dpq": {
+      "total": 11,
+      "submitted": 0,
+      "rejected": 11,
+      "winRate": 0,
+      "avgSharpe": 1.266,
+      "avgFitness": 0.917,
+      "avgTurnover": 0.206,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 6,
+        "CORRELATION": 5,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_epsf12": {
+      "total": 9,
+      "submitted": 0,
+      "rejected": 9,
+      "winRate": 0,
+      "avgSharpe": 0.664,
+      "avgFitness": 0.456,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.44,
+      "failures": {
+        "PERFORMANCE": 7,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_epsfxq": {
+      "total": 8,
+      "submitted": 0,
+      "rejected": 8,
+      "winRate": 0,
+      "avgSharpe": 0.959,
+      "avgFitness": 0.717,
+      "avgTurnover": 0.223,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.55,
+      "failures": {
+        "PERFORMANCE": 6,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_epsx12": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 5,
+      "winRate": 0,
+      "avgSharpe": 0.798,
+      "avgFitness": 0.498,
+      "avgTurnover": 0.214,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.15,
+      "failures": {
+        "PERFORMANCE": 5,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_lctq": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 1.462,
+      "avgFitness": 1.167,
+      "avgTurnover": 0.186,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_ltq": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 1.69,
+      "avgFitness": 1.517,
+      "avgTurnover": 0.199,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.72,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 3,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_nopiq": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 0.653,
+      "avgFitness": 0.392,
+      "avgTurnover": 0.187,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.56,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cld4": {
+      "total": 20,
+      "submitted": 0,
+      "rejected": 20,
+      "winRate": 0,
+      "avgSharpe": 1.231,
+      "avgFitness": 0.927,
+      "avgTurnover": 0.202,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.81,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 10,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "snt_buzz": {
+      "total": 35,
+      "submitted": 0,
+      "rejected": 35,
+      "winRate": 0,
+      "avgSharpe": 0.499,
+      "avgFitness": 0.334,
+      "avgTurnover": 0.204,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.78,
+      "failures": {
+        "PERFORMANCE": 31,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cik": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 0.022,
+      "avgFitness": -0.04,
+      "avgTurnover": 0.193,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.62,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cimii": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.782,
+      "avgFitness": 0.477,
+      "avgTurnover": 0.206,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.62,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_ciother": {
+      "total": 12,
+      "submitted": 0,
+      "rejected": 12,
+      "winRate": 0,
+      "avgSharpe": 0.988,
+      "avgFitness": 0.572,
+      "avgTurnover": 0.266,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.79,
+      "failures": {
+        "PERFORMANCE": 11,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cipen": {
+      "total": 10,
+      "submitted": 0,
+      "rejected": 10,
+      "winRate": 0,
+      "avgSharpe": 0.817,
+      "avgFitness": 0.494,
+      "avgTurnover": 0.19,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.36,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cisecgl": {
+      "total": 12,
+      "submitted": 0,
+      "rejected": 12,
+      "winRate": 0,
+      "avgSharpe": 0.963,
+      "avgFitness": 0.53,
+      "avgTurnover": 0.236,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.85,
+      "failures": {
+        "PERFORMANCE": 10,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_citotal": {
+      "total": 13,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 0.692,
+      "avgFitness": 0.397,
+      "avgTurnover": 0.227,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.25,
+      "failures": {
+        "PERFORMANCE": 13,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_city": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 0.36,
+      "avgFitness": 0.223,
+      "avgTurnover": 0.134,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.62,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cld3": {
+      "total": 4,
+      "submitted": 1,
+      "rejected": 3,
+      "winRate": 0.25,
+      "avgSharpe": 1.74,
+      "avgFitness": 1.292,
+      "avgTurnover": 0.241,
+      "avgSelfCorr": 0.682,
+      "maxSharpe": 2.04,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cld5": {
+      "total": 8,
+      "submitted": 1,
+      "rejected": 7,
+      "winRate": 0.125,
+      "avgSharpe": 1.167,
+      "avgFitness": 0.703,
+      "avgTurnover": 0.229,
+      "avgSelfCorr": 0.646,
+      "maxSharpe": 2.08,
+      "failures": {
+        "PERFORMANCE": 7,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_actq": {
+      "total": 16,
+      "submitted": 0,
+      "rejected": 16,
+      "winRate": 0,
+      "avgSharpe": 0.958,
+      "avgFitness": 0.688,
+      "avgTurnover": 0.192,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.66,
+      "failures": {
+        "PERFORMANCE": 15,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_atq": {
+      "total": 15,
+      "submitted": 0,
+      "rejected": 15,
+      "winRate": 0,
+      "avgSharpe": 1.199,
+      "avgFitness": 0.819,
+      "avgTurnover": 0.229,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.8,
+      "failures": {
+        "PERFORMANCE": 9,
+        "CORRELATION": 5,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_ceqq": {
+      "total": 13,
+      "submitted": 0,
+      "rejected": 13,
+      "winRate": 0,
+      "avgSharpe": 0.666,
+      "avgFitness": 0.414,
+      "avgTurnover": 0.167,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.17,
+      "failures": {
+        "PERFORMANCE": 13,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptmfmq_dpq": {
+      "total": 18,
+      "submitted": 0,
+      "rejected": 18,
+      "winRate": 0,
+      "avgSharpe": 1.084,
+      "avgFitness": 0.769,
+      "avgTurnover": 0.19,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.63,
+      "failures": {
+        "PERFORMANCE": 15,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accumulated_amortization_customer_intangibles": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.15,
+      "avgFitness": 0.79,
+      "avgTurnover": 0.187,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.15,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accumulated_amortization_customer_intangibles_2": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.955,
+      "avgFitness": 0.585,
+      "avgTurnover": 0.177,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.08,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accumulated_amortization_finite_intangibles": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.785,
+      "avgFitness": 0.48,
+      "avgTurnover": 0.153,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.86,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accumulated_oci_net_of_tax_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.62,
+      "avgFitness": 0.41,
+      "avgTurnover": 0.095,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.62,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_cash_equivalents_business_combination": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.56,
+      "avgFitness": 0.275,
+      "avgTurnover": 0.121,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.67,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_finite_intangible_assets": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.485,
+      "avgFitness": 0.21,
+      "avgTurnover": 0.157,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.59,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_finite_intangible_assets_total": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.195,
+      "avgFitness": 0.06,
+      "avgTurnover": 0.14,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.31,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_intangible_avg_useful_life": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.43,
+      "avgFitness": 0.24,
+      "avgTurnover": 0.091,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.43,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_assets_property_plant_equipment": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.05,
+      "avgFitness": 0.7,
+      "avgTurnover": 0.163,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.05,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_oeps12": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 0.642,
+      "avgFitness": 0.45,
+      "avgTurnover": 0.207,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.25,
+      "failures": {
+        "PERFORMANCE": 4,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_oiadpq": {
+      "total": 6,
+      "submitted": 0,
+      "rejected": 6,
+      "winRate": 0,
+      "avgSharpe": 1.018,
+      "avgFitness": 0.743,
+      "avgTurnover": 0.204,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.26,
+      "failures": {
+        "PERFORMANCE": 5,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_cptnewqv1300_oibdpq": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 1.083,
+      "avgFitness": 0.803,
+      "avgTurnover": 0.209,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.21,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_opepsq": {
+      "total": 5,
+      "submitted": 0,
+      "rejected": 5,
+      "winRate": 0,
+      "avgSharpe": 1.314,
+      "avgFitness": 1.032,
+      "avgTurnover": 0.221,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.76,
+      "failures": {
+        "PERFORMANCE": 3,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_corporate_action_sentiment": {
+      "total": 15,
+      "submitted": 0,
+      "rejected": 15,
+      "winRate": 0,
+      "avgSharpe": 0.838,
+      "avgFitness": 0.478,
+      "avgTurnover": 0.167,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.13,
+      "failures": {
+        "PERFORMANCE": 14,
+        "CORRELATION": 0,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_rectq": {
+      "total": 4,
+      "submitted": 0,
+      "rejected": 4,
+      "winRate": 0,
+      "avgSharpe": 1.09,
+      "avgFitness": 0.923,
+      "avgTurnover": 0.177,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.69,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_req": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.25,
+      "avgFitness": 0.19,
+      "avgTurnover": 0.181,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.75,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptnewqv1300_saleq": {
+      "total": 7,
+      "submitted": 0,
+      "rejected": 7,
+      "winRate": 0,
+      "avgSharpe": 1.386,
+      "avgFitness": 1.144,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.84,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 4,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_dc": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.35,
+      "avgFitness": 0.77,
+      "avgTurnover": 0.275,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.35,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 1,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dcvt": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.88,
+      "avgFitness": 0.45,
+      "avgTurnover": 0.264,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.88,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dltp": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.645,
+      "avgFitness": 1.355,
+      "avgTurnover": 0.237,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.7,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_liabilities_assumed": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.49,
+      "avgFitness": 0.24,
+      "avgTurnover": 0.084,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.49,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_proforma_revenue": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.085,
+      "avgFitness": 0.775,
+      "avgTurnover": 0.142,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.17,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_related_costs_expense": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.1,
+      "avgFitness": 0.02,
+      "avgTurnover": 0.16,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.1,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_related_expenses": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.34,
+      "avgFitness": 0.145,
+      "avgTurnover": 0.147,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.44,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_total_purchase_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.5,
+      "avgFitness": 0.26,
+      "avgTurnover": 0.079,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.5,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "actual_return_on_pension_plan_assets": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.22,
+      "avgFitness": 0.82,
+      "avgTurnover": 0.12,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.47,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "afss_accumulated_oci_adjustment_net_tax": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.58,
+      "avgFitness": 0.275,
+      "avgTurnover": 0.161,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.79,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "allocated_sbp_expense_rsu": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.16,
+      "avgFitness": 0.065,
+      "avgTurnover": 0.152,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.32,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "allowance_for_doubtful_accounts_2": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.75,
+      "avgFitness": 1.51,
+      "avgTurnover": 0.165,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.75,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "annual_intangible_assets_net_carrying_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.25,
+      "avgFitness": 0.1,
+      "avgTurnover": 0.086,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.25,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "antidilutive_securities_eps_exclusion_count": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.375,
+      "avgFitness": 0.195,
+      "avgTurnover": 0.142,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.42,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "antidilutive_securities_excluded_eps": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.33,
+      "avgFitness": 0.145,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.39,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "antidilutive_stock_options_excluded_eps": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.23,
+      "avgFitness": 0.1,
+      "avgTurnover": 0.139,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.23,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "assets_fair_value_lvl1": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.47,
+      "avgFitness": 0.24,
+      "avgTurnover": 0.086,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.47,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "assets_fair_value_lvl2": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.77,
+      "avgFitness": 0.46,
+      "avgTurnover": 0.176,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.77,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "authorized_exercisable_options_count_price_range": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.32,
+      "avgFitness": 0.12,
+      "avgTurnover": 0.17,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.32,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "authorized_option_shares_outstanding_count": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.21,
+      "avgFitness": 0.07,
+      "avgTurnover": 0.13,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.21,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "authorized_stock_buyback_amount": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.1,
+      "avgFitness": 0.86,
+      "avgTurnover": 0.09,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.1,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "available_for_sale_securities_amortized_cost": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.53,
+      "avgFitness": 0.26,
+      "avgTurnover": 0.133,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.53,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "available_for_sale_securities_oci_net": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.84,
+      "avgFitness": 0.51,
+      "avgTurnover": 0.096,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.84,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cptrank_gvkeymap": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 0.86,
+      "avgFitness": 0.72,
+      "avgTurnover": 0.119,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.02,
+      "failures": {
+        "PERFORMANCE": 2,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cshpri": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.21,
+      "avgFitness": 0.81,
+      "avgTurnover": 0.259,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.21,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cshr": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.35,
+      "avgFitness": 0.945,
+      "avgTurnover": 0.23,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.48,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cshtrq": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.59,
+      "avgFitness": 0.42,
+      "avgTurnover": 0.155,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.59,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cstkcv": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.3,
+      "avgFitness": 0.68,
+      "avgTurnover": 0.29,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.3,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_cstkcvq": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.96,
+      "avgFitness": 0.71,
+      "avgTurnover": 0.122,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.96,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dclo": {
+      "total": 3,
+      "submitted": 0,
+      "rejected": 3,
+      "winRate": 0,
+      "avgSharpe": 1.523,
+      "avgFitness": 1.12,
+      "avgTurnover": 0.228,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.68,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 3,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dcpstk": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.395,
+      "avgFitness": 0.795,
+      "avgTurnover": 0.27,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.65,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 1
+      }
+    },
+    "fnd6_dcvsub": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.455,
+      "avgFitness": 1.365,
+      "avgTurnover": 0.142,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.47,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd1": {
+      "total": 2,
+      "submitted": 0,
+      "rejected": 2,
+      "winRate": 0,
+      "avgSharpe": 1.445,
+      "avgFitness": 1.185,
+      "avgTurnover": 0.172,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.47,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 2,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fscore_bfl_profitability": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.91,
+      "avgFitness": 0.59,
+      "avgTurnover": 0.11,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.91,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fscore_bfl_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.91,
+      "avgFitness": 0.59,
+      "avgTurnover": 0.11,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.91,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_event_novelty_score": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.95,
+      "avgFitness": 0.63,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.95,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "mean_event_sentiment_score": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.95,
+      "avgFitness": 0.63,
+      "avgTurnover": 0.195,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.95,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_allocated_share_based_compensation_expense_q": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.37,
+      "avgFitness": 0.18,
+      "avgTurnover": 0.147,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.37,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_accum_oth_income_loss_net_of_tax_q": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.05,
+      "avgFitness": 0.01,
+      "avgTurnover": 0.123,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.05,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_accrued_liab_curr_q": {
+      "total": 2,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 0.5,
+      "avgSharpe": 1.64,
+      "avgFitness": 1.315,
+      "avgTurnover": 0.174,
+      "avgSelfCorr": 0.642,
+      "maxSharpe": 1.83,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fscore_bfl_quality": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.17,
+      "avgFitness": 0.04,
+      "avgTurnover": 0.185,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.17,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fn_accum_depr_depletion_and_amortization_ppne_q": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.26,
+      "avgFitness": 1,
+      "avgTurnover": 0.198,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.26,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "accumulated_depreciation_depletion_amortization_ppne": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.45,
+      "avgFitness": 1.24,
+      "avgTurnover": 0.15,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_goodwill_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.14,
+      "avgFitness": 0.04,
+      "avgTurnover": 0.122,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.14,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquired_property_equipment_value": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.96,
+      "avgFitness": 0.72,
+      "avgTurnover": 0.09,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.96,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_goodwill_amount": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.5,
+      "avgFitness": 0.23,
+      "avgTurnover": 0.161,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.5,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "acquisition_total_purchase_price": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.23,
+      "avgFitness": 0.08,
+      "avgTurnover": 0.126,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.23,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "allocated_sbp_expense_stock_options": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": -0.02,
+      "avgFitness": 0,
+      "avgTurnover": 0.137,
+      "avgSelfCorr": null,
+      "maxSharpe": -0.02,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "amortized_cost_available_securities": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.65,
+      "avgFitness": 0.34,
+      "avgTurnover": 0.168,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.65,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd2": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.79,
+      "avgFitness": 1.07,
+      "avgTurnover": 0.292,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.79,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd3": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.19,
+      "avgFitness": 1.23,
+      "avgTurnover": 0.113,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.19,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd4": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 2.07,
+      "avgFitness": 1.76,
+      "avgTurnover": 0.262,
+      "avgSelfCorr": null,
+      "maxSharpe": 2.07,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dd5": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.99,
+      "avgFitness": 1.61,
+      "avgTurnover": 0.232,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dilavx": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.75,
+      "avgFitness": 0.53,
+      "avgTurnover": 0.146,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.75,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dlcch": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.86,
+      "avgFitness": 0.34,
+      "avgTurnover": 0.289,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.86,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dltis": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.89,
+      "avgFitness": 0.67,
+      "avgTurnover": 0.114,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.89,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dltr": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.75,
+      "avgFitness": 1.47,
+      "avgTurnover": 0.218,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.75,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dn": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.44,
+      "avgFitness": 1.2,
+      "avgTurnover": 0.272,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.44,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_ds": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.04,
+      "avgFitness": 0.67,
+      "avgTurnover": 0.331,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.04,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dudd": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 0.84,
+      "avgFitness": 0.53,
+      "avgTurnover": 0.169,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.84,
+      "failures": {
+        "PERFORMANCE": 1,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dvpa": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 2.06,
+      "avgFitness": 1.11,
+      "avgTurnover": 0.506,
+      "avgSelfCorr": 0.707,
+      "maxSharpe": 2.06,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "fnd6_dxd3": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 1,
+      "winRate": 0,
+      "avgSharpe": 1.98,
+      "avgFitness": 1.58,
+      "avgTurnover": 0.267,
+      "avgSelfCorr": 0.793,
+      "maxSharpe": 1.98,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 1,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "positive_days": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 0.99,
+      "avgFitness": 1.13,
+      "avgTurnover": 0.03,
+      "avgSelfCorr": null,
+      "maxSharpe": 0.99,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "clv": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.45,
+      "avgFitness": 0.78,
+      "avgTurnover": 0.68,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "low": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.45,
+      "avgFitness": 0.78,
+      "avgTurnover": 0.68,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "high": {
+      "total": 1,
+      "submitted": 0,
+      "rejected": 0,
+      "winRate": 0,
+      "avgSharpe": 1.45,
+      "avgFitness": 0.78,
+      "avgTurnover": 0.68,
+      "avgSelfCorr": null,
+      "maxSharpe": 1.45,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    },
+    "cap": {
+      "total": 1,
+      "submitted": 1,
+      "rejected": 0,
+      "winRate": 1,
+      "avgSharpe": 1.39,
+      "avgFitness": 1.06,
+      "avgTurnover": 0.087,
+      "avgSelfCorr": 0.328,
+      "maxSharpe": 1.39,
+      "failures": {
+        "PERFORMANCE": 0,
+        "CORRELATION": 0,
+        "TECHNICAL": 0,
+        "PLATFORM": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+cloud_data/
+cloud_config.json
+dashboard_password.txt
+trusted_devices.json
+*.log
+*.pid
+*.signal
+BrainProfile/

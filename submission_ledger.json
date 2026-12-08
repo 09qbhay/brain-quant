@@ -1,0 +1,973 @@
+[
+  {
+    "experiment": 1,
+    "id": "mLaqozA5",
+    "theme": "CapEx_Discipline",
+    "code": "-group_rank(capex / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.86,
+      "fitness": -0.39,
+      "turnover": 0.0194,
+      "prodCorr": "pending",
+      "selfCorr": 0.1451
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.86 < 1.58",
+      "Fitness -0.39 < 1.0",
+      "Turnover 1.9% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:23:34.986Z"
+  },
+  {
+    "experiment": 2,
+    "id": "QP0n0rOG",
+    "theme": "Asset_Efficiency",
+    "code": "group_rank(ts_delta(sales / (assets + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.14,
+      "fitness": -0.03,
+      "turnover": 0.0382,
+      "prodCorr": "pending",
+      "selfCorr": -0.1491
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.14 < 1.58",
+      "Fitness -0.03 < 1.0",
+      "Turnover 3.8% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:26:14.984Z"
+  },
+  {
+    "experiment": 3,
+    "id": "vRA5ANzA",
+    "theme": "Margin_Expansion",
+    "code": "group_rank(ts_delta((sales - cogs) / (sales + 0.01), 120), subindustry)",
+    "metrics": {
+      "sharpe": 0.38,
+      "fitness": 0.11,
+      "turnover": 0.0512,
+      "prodCorr": "pending",
+      "selfCorr": 0.0109
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.38 < 1.58",
+      "Fitness 0.11 < 1.0",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:28:48.005Z"
+  },
+  {
+    "experiment": 4,
+    "id": "1YWoW2kQ",
+    "theme": "Cashflow_Yield",
+    "code": "group_rank(cashflow_op / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.19,
+      "fitness": 0.07,
+      "turnover": 0.0199,
+      "prodCorr": "pending",
+      "selfCorr": -0.1953
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.19 < 1.58",
+      "Fitness 0.07 < 1.0",
+      "Turnover 2.0% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:32:01.986Z"
+  },
+  {
+    "experiment": 5,
+    "id": "3q0EGrMe",
+    "theme": "Op_Margin_Trend",
+    "code": "group_rank(ts_delta(operating_income / (sales + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.11,
+      "fitness": -0.02,
+      "turnover": 0.0419,
+      "prodCorr": "pending",
+      "selfCorr": -0.01
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.11 < 1.58",
+      "Fitness -0.02 < 1.0",
+      "Turnover 4.2% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:34:40.995Z"
+  },
+  {
+    "experiment": 6,
+    "id": "vRA5Yedv",
+    "theme": "Analyst_Revision",
+    "code": "group_rank(ts_delta(ts_backfill(vec_avg(anl4_ady_mean), 60), 60) / (abs(ts_backfill(vec_avg(anl4_ady_mean), 60)) + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.42,
+      "fitness": -0.07,
+      "turnover": 0.3698,
+      "prodCorr": "pending",
+      "selfCorr": 0.0613
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.42 < 1.58",
+      "Fitness -0.07 < 1.0",
+      "Turnover 37.0% outside 5%-35%",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 2/4 (anl4_ady_mean, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:37:13.992Z"
+  },
+  {
+    "experiment": 7,
+    "id": "P05nPMeW",
+    "theme": "Retained_Capital",
+    "code": "group_rank(retained_earnings / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.03,
+      "fitness": 0,
+      "turnover": 0.0312,
+      "prodCorr": "pending",
+      "selfCorr": -0.2042
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.03 < 1.58",
+      "Fitness 0 < 1.0",
+      "Turnover 3.1% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:40:00.995Z"
+  },
+  {
+    "experiment": 8,
+    "id": "9ql9G502",
+    "theme": "Quality_Blend",
+    "code": "group_rank((operating_income / (assets + 0.01)) + (cashflow_op / (assets + 0.01)), subindustry)",
+    "metrics": {
+      "sharpe": 0.2,
+      "fitness": 0.08,
+      "turnover": 0.0232,
+      "prodCorr": "pending",
+      "selfCorr": -0.1988
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.2 < 1.58",
+      "Fitness 0.08 < 1.0",
+      "Turnover 2.3% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:42:38.993Z"
+  },
+  {
+    "experiment": 9,
+    "id": "VkNXZJe0",
+    "theme": "Accrual_Discipline",
+    "code": "group_rank((cashflow_op - operating_income) / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.16,
+      "fitness": 0.05,
+      "turnover": 0.0256,
+      "prodCorr": "pending",
+      "selfCorr": -0.1948
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.16 < 1.58",
+      "Fitness 0.05 < 1.0",
+      "Turnover 2.6% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:45:30.986Z"
+  },
+  {
+    "experiment": 10,
+    "id": "e7anNrNE",
+    "theme": "Volume_Pullback",
+    "code": "group_rank(ts_decay_linear(-ts_delta(close, 5), 5) * (ts_mean(volume, 5) / (ts_mean(volume, 20) + 1)), subindustry)",
+    "metrics": {
+      "sharpe": 1.28,
+      "fitness": 0.7,
+      "turnover": 0.2812,
+      "prodCorr": "pending",
+      "selfCorr": 0.5181
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 1.28 < 1.58",
+      "Fitness 0.7 < 1.0",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 3/4 (close, volume, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_FITNESS",
+      "Prod corr pending > 0.55",
+      "Self corr 0.5181 >= 0.35"
+    ],
+    "timestamp": "2026-11-16T17:48:13.014Z"
+  },
+  {
+    "experiment": 11,
+    "id": "mLaqozA5",
+    "theme": "CapEx_Discipline",
+    "code": "-group_rank(capex / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.86,
+      "fitness": -0.39,
+      "turnover": 0.0194,
+      "prodCorr": "pending",
+      "selfCorr": 0.1451
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.86 < 1.58",
+      "Fitness -0.39 < 1.0",
+      "Turnover 1.9% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:50:41.986Z"
+  },
+  {
+    "experiment": 12,
+    "id": "QP0n0rOG",
+    "theme": "Asset_Efficiency",
+    "code": "group_rank(ts_delta(sales / (assets + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.14,
+      "fitness": -0.03,
+      "turnover": 0.0382,
+      "prodCorr": "pending",
+      "selfCorr": -0.1491
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.14 < 1.58",
+      "Fitness -0.03 < 1.0",
+      "Turnover 3.8% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:53:19.989Z"
+  },
+  {
+    "experiment": 13,
+    "id": "vRA5ANzA",
+    "theme": "Margin_Expansion",
+    "code": "group_rank(ts_delta((sales - cogs) / (sales + 0.01), 120), subindustry)",
+    "metrics": {
+      "sharpe": 0.38,
+      "fitness": 0.11,
+      "turnover": 0.0512,
+      "prodCorr": "pending",
+      "selfCorr": 0.0109
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.38 < 1.58",
+      "Fitness 0.11 < 1.0",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:56:03.005Z"
+  },
+  {
+    "experiment": 14,
+    "id": "1YWoW2kQ",
+    "theme": "Cashflow_Yield",
+    "code": "group_rank(cashflow_op / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.19,
+      "fitness": 0.07,
+      "turnover": 0.0199,
+      "prodCorr": "pending",
+      "selfCorr": -0.1953
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.19 < 1.58",
+      "Fitness 0.07 < 1.0",
+      "Turnover 2.0% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T17:59:49.314Z"
+  },
+  {
+    "experiment": 15,
+    "id": "3q0EGrMe",
+    "theme": "Op_Margin_Trend",
+    "code": "group_rank(ts_delta(operating_income / (sales + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.11,
+      "fitness": -0.02,
+      "turnover": 0.0419,
+      "prodCorr": "pending",
+      "selfCorr": -0.01
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.11 < 1.58",
+      "Fitness -0.02 < 1.0",
+      "Turnover 4.2% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:02:35.988Z"
+  },
+  {
+    "experiment": 16,
+    "id": "vRA5Yedv",
+    "theme": "Analyst_Revision",
+    "code": "group_rank(ts_delta(ts_backfill(vec_avg(anl4_ady_mean), 60), 60) / (abs(ts_backfill(vec_avg(anl4_ady_mean), 60)) + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.42,
+      "fitness": -0.07,
+      "turnover": 0.3698,
+      "prodCorr": "pending",
+      "selfCorr": 0.0613
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.42 < 1.58",
+      "Fitness -0.07 < 1.0",
+      "Turnover 37.0% outside 5%-35%",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 2/4 (anl4_ady_mean, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:05:17.011Z"
+  },
+  {
+    "experiment": 17,
+    "id": "P05nPMeW",
+    "theme": "Retained_Capital",
+    "code": "group_rank(retained_earnings / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.03,
+      "fitness": 0,
+      "turnover": 0.0312,
+      "prodCorr": "pending",
+      "selfCorr": -0.2042
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.03 < 1.58",
+      "Fitness 0 < 1.0",
+      "Turnover 3.1% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:08:11.019Z"
+  },
+  {
+    "experiment": 18,
+    "id": "9ql9G502",
+    "theme": "Quality_Blend",
+    "code": "group_rank((operating_income / (assets + 0.01)) + (cashflow_op / (assets + 0.01)), subindustry)",
+    "metrics": {
+      "sharpe": 0.2,
+      "fitness": 0.08,
+      "turnover": 0.0232,
+      "prodCorr": "pending",
+      "selfCorr": -0.1988
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.2 < 1.58",
+      "Fitness 0.08 < 1.0",
+      "Turnover 2.3% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:10:57.000Z"
+  },
+  {
+    "experiment": 20,
+    "id": "e7anNrNE",
+    "theme": "Volume_Pullback",
+    "code": "group_rank(ts_decay_linear(-ts_delta(close, 5), 5) * (ts_mean(volume, 5) / (ts_mean(volume, 20) + 1)), subindustry)",
+    "metrics": {
+      "sharpe": 1.28,
+      "fitness": 0.7,
+      "turnover": 0.2812,
+      "prodCorr": "pending",
+      "selfCorr": 0.5181
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 1.28 < 1.58",
+      "Fitness 0.7 < 1.0",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 3/4 (close, volume, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_FITNESS",
+      "Prod corr pending > 0.55",
+      "Self corr 0.5181 >= 0.35"
+    ],
+    "timestamp": "2026-11-16T18:14:54.006Z"
+  },
+  {
+    "experiment": 21,
+    "id": "mLaqozA5",
+    "theme": "CapEx_Discipline",
+    "code": "-group_rank(capex / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.86,
+      "fitness": -0.39,
+      "turnover": 0.0194,
+      "prodCorr": "pending",
+      "selfCorr": 0.1451
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.86 < 1.58",
+      "Fitness -0.39 < 1.0",
+      "Turnover 1.9% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:17:21.139Z"
+  },
+  {
+    "experiment": 22,
+    "id": "QP0n0rOG",
+    "theme": "Asset_Efficiency",
+    "code": "group_rank(ts_delta(sales / (assets + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.14,
+      "fitness": -0.03,
+      "turnover": 0.0382,
+      "prodCorr": "pending",
+      "selfCorr": -0.1491
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.14 < 1.58",
+      "Fitness -0.03 < 1.0",
+      "Turnover 3.8% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:20:04.017Z"
+  },
+  {
+    "experiment": 23,
+    "id": "vRA5ANzA",
+    "theme": "Margin_Expansion",
+    "code": "group_rank(ts_delta((sales - cogs) / (sales + 0.01), 120), subindustry)",
+    "metrics": {
+      "sharpe": 0.38,
+      "fitness": 0.11,
+      "turnover": 0.0512,
+      "prodCorr": "pending",
+      "selfCorr": 0.0109
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.38 < 1.58",
+      "Fitness 0.11 < 1.0",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:22:40.999Z"
+  },
+  {
+    "experiment": 24,
+    "id": "1YWoW2kQ",
+    "theme": "Cashflow_Yield",
+    "code": "group_rank(cashflow_op / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.19,
+      "fitness": 0.07,
+      "turnover": 0.0199,
+      "prodCorr": "pending",
+      "selfCorr": -0.1953
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.19 < 1.58",
+      "Fitness 0.07 < 1.0",
+      "Turnover 2.0% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:25:40.022Z"
+  },
+  {
+    "experiment": 25,
+    "id": "3q0EGrMe",
+    "theme": "Op_Margin_Trend",
+    "code": "group_rank(ts_delta(operating_income / (sales + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.11,
+      "fitness": -0.02,
+      "turnover": 0.0419,
+      "prodCorr": "pending",
+      "selfCorr": -0.01
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.11 < 1.58",
+      "Fitness -0.02 < 1.0",
+      "Turnover 4.2% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:28:23.999Z"
+  },
+  {
+    "experiment": 26,
+    "id": "vRA5Yedv",
+    "theme": "Analyst_Revision",
+    "code": "group_rank(ts_delta(ts_backfill(vec_avg(anl4_ady_mean), 60), 60) / (abs(ts_backfill(vec_avg(anl4_ady_mean), 60)) + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.42,
+      "fitness": -0.07,
+      "turnover": 0.3698,
+      "prodCorr": "pending",
+      "selfCorr": 0.0613
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.42 < 1.58",
+      "Fitness -0.07 < 1.0",
+      "Turnover 37.0% outside 5%-35%",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 2/4 (anl4_ady_mean, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:31:04.033Z"
+  },
+  {
+    "experiment": 27,
+    "id": "P05nPMeW",
+    "theme": "Retained_Capital",
+    "code": "group_rank(retained_earnings / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.03,
+      "fitness": 0,
+      "turnover": 0.0312,
+      "prodCorr": "pending",
+      "selfCorr": -0.2042
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.03 < 1.58",
+      "Fitness 0 < 1.0",
+      "Turnover 3.1% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:33:50.002Z"
+  },
+  {
+    "experiment": 28,
+    "id": "9ql9G502",
+    "theme": "Quality_Blend",
+    "code": "group_rank((operating_income / (assets + 0.01)) + (cashflow_op / (assets + 0.01)), subindustry)",
+    "metrics": {
+      "sharpe": 0.2,
+      "fitness": 0.08,
+      "turnover": 0.0232,
+      "prodCorr": "pending",
+      "selfCorr": -0.1988
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.2 < 1.58",
+      "Fitness 0.08 < 1.0",
+      "Turnover 2.3% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:36:33.001Z"
+  },
+  {
+    "experiment": 29,
+    "id": "VkNXZJe0",
+    "theme": "Accrual_Discipline",
+    "code": "group_rank((cashflow_op - operating_income) / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.16,
+      "fitness": 0.05,
+      "turnover": 0.0256,
+      "prodCorr": "pending",
+      "selfCorr": -0.1948
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.16 < 1.58",
+      "Fitness 0.05 < 1.0",
+      "Turnover 2.6% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:39:06.000Z"
+  },
+  {
+    "experiment": 30,
+    "id": "e7anNrNE",
+    "theme": "Volume_Pullback",
+    "code": "group_rank(ts_decay_linear(-ts_delta(close, 5), 5) * (ts_mean(volume, 5) / (ts_mean(volume, 20) + 1)), subindustry)",
+    "metrics": {
+      "sharpe": 1.28,
+      "fitness": 0.7,
+      "turnover": 0.2812,
+      "prodCorr": "pending",
+      "selfCorr": 0.5181
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 1.28 < 1.58",
+      "Fitness 0.7 < 1.0",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 3/4 (close, volume, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_FITNESS",
+      "Prod corr pending > 0.55",
+      "Self corr 0.5181 >= 0.35"
+    ],
+    "timestamp": "2026-11-16T18:41:46.003Z"
+  },
+  {
+    "experiment": 31,
+    "id": "mLaqozA5",
+    "theme": "CapEx_Discipline",
+    "code": "-group_rank(capex / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.86,
+      "fitness": -0.39,
+      "turnover": 0.0194,
+      "prodCorr": "pending",
+      "selfCorr": 0.1451
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.86 < 1.58",
+      "Fitness -0.39 < 1.0",
+      "Turnover 1.9% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:44:23.992Z"
+  },
+  {
+    "experiment": 32,
+    "id": "QP0n0rOG",
+    "theme": "Asset_Efficiency",
+    "code": "group_rank(ts_delta(sales / (assets + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.14,
+      "fitness": -0.03,
+      "turnover": 0.0382,
+      "prodCorr": "pending",
+      "selfCorr": -0.1491
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.14 < 1.58",
+      "Fitness -0.03 < 1.0",
+      "Turnover 3.8% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:47:19.988Z"
+  },
+  {
+    "experiment": 33,
+    "id": "vRA5ANzA",
+    "theme": "Margin_Expansion",
+    "code": "group_rank(ts_delta((sales - cogs) / (sales + 0.01), 120), subindustry)",
+    "metrics": {
+      "sharpe": 0.38,
+      "fitness": 0.11,
+      "turnover": 0.0512,
+      "prodCorr": "pending",
+      "selfCorr": 0.0109
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.38 < 1.58",
+      "Fitness 0.11 < 1.0",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:49:53.002Z"
+  },
+  {
+    "experiment": 34,
+    "id": "1YWoW2kQ",
+    "theme": "Cashflow_Yield",
+    "code": "group_rank(cashflow_op / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.19,
+      "fitness": 0.07,
+      "turnover": 0.0199,
+      "prodCorr": "pending",
+      "selfCorr": -0.1953
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.19 < 1.58",
+      "Fitness 0.07 < 1.0",
+      "Turnover 2.0% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:52:28.987Z"
+  },
+  {
+    "experiment": 35,
+    "id": "3q0EGrMe",
+    "theme": "Op_Margin_Trend",
+    "code": "group_rank(ts_delta(operating_income / (sales + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.11,
+      "fitness": -0.02,
+      "turnover": 0.0419,
+      "prodCorr": "pending",
+      "selfCorr": -0.01
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.11 < 1.58",
+      "Fitness -0.02 < 1.0",
+      "Turnover 4.2% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:55:17.992Z"
+  },
+  {
+    "experiment": 36,
+    "id": "vRA5Yedv",
+    "theme": "Analyst_Revision",
+    "code": "group_rank(ts_delta(ts_backfill(vec_avg(anl4_ady_mean), 60), 60) / (abs(ts_backfill(vec_avg(anl4_ady_mean), 60)) + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.42,
+      "fitness": -0.07,
+      "turnover": 0.3698,
+      "prodCorr": "pending",
+      "selfCorr": 0.0613
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.42 < 1.58",
+      "Fitness -0.07 < 1.0",
+      "Turnover 37.0% outside 5%-35%",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 2/4 (anl4_ady_mean, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T18:58:02.995Z"
+  },
+  {
+    "experiment": 37,
+    "id": "P05nPMeW",
+    "theme": "Retained_Capital",
+    "code": "group_rank(retained_earnings / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.03,
+      "fitness": 0,
+      "turnover": 0.0312,
+      "prodCorr": "pending",
+      "selfCorr": -0.2042
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.03 < 1.58",
+      "Fitness 0 < 1.0",
+      "Turnover 3.1% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:00:30.057Z"
+  },
+  {
+    "experiment": 38,
+    "id": "9ql9G502",
+    "theme": "Quality_Blend",
+    "code": "group_rank((operating_income / (assets + 0.01)) + (cashflow_op / (assets + 0.01)), subindustry)",
+    "metrics": {
+      "sharpe": 0.2,
+      "fitness": 0.08,
+      "turnover": 0.0232,
+      "prodCorr": "pending",
+      "selfCorr": -0.1988
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.2 < 1.58",
+      "Fitness 0.08 < 1.0",
+      "Turnover 2.3% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:03:04.979Z"
+  },
+  {
+    "experiment": 39,
+    "id": "VkNXZJe0",
+    "theme": "Accrual_Discipline",
+    "code": "group_rank((cashflow_op - operating_income) / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.16,
+      "fitness": 0.05,
+      "turnover": 0.0256,
+      "prodCorr": "pending",
+      "selfCorr": -0.1948
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.16 < 1.58",
+      "Fitness 0.05 < 1.0",
+      "Turnover 2.6% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:05:43.983Z"
+  },
+  {
+    "experiment": 40,
+    "id": "e7anNrNE",
+    "theme": "Volume_Pullback",
+    "code": "group_rank(ts_decay_linear(-ts_delta(close, 5), 5) * (ts_mean(volume, 5) / (ts_mean(volume, 20) + 1)), subindustry)",
+    "metrics": {
+      "sharpe": 1.28,
+      "fitness": 0.7,
+      "turnover": 0.2812,
+      "prodCorr": "pending",
+      "selfCorr": 0.5181
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 1.28 < 1.58",
+      "Fitness 0.7 < 1.0",
+      "COMPLY FAIL | ops: 9/8 [FAIL] | fields: 3/4 (close, volume, subindustry; grouping: 1) [OK] | pyramid cells: 0/2 (none) [OK]",
+      "Failed platform checks: LOW_FITNESS",
+      "Prod corr pending > 0.55",
+      "Self corr 0.5181 >= 0.35"
+    ],
+    "timestamp": "2026-11-16T19:08:37.973Z"
+  },
+  {
+    "experiment": 41,
+    "id": "mLaqozA5",
+    "theme": "CapEx_Discipline",
+    "code": "-group_rank(capex / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": -0.86,
+      "fitness": -0.39,
+      "turnover": 0.0194,
+      "prodCorr": "pending",
+      "selfCorr": 0.1451
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.86 < 1.58",
+      "Fitness -0.39 < 1.0",
+      "Turnover 1.9% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:11:19.022Z"
+  },
+  {
+    "experiment": 42,
+    "id": "QP0n0rOG",
+    "theme": "Asset_Efficiency",
+    "code": "group_rank(ts_delta(sales / (assets + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.14,
+      "fitness": -0.03,
+      "turnover": 0.0382,
+      "prodCorr": "pending",
+      "selfCorr": -0.1491
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.14 < 1.58",
+      "Fitness -0.03 < 1.0",
+      "Turnover 3.8% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:14:49.976Z"
+  },
+  {
+    "experiment": 43,
+    "id": "vRA5ANzA",
+    "theme": "Margin_Expansion",
+    "code": "group_rank(ts_delta((sales - cogs) / (sales + 0.01), 120), subindustry)",
+    "metrics": {
+      "sharpe": 0.38,
+      "fitness": 0.11,
+      "turnover": 0.0512,
+      "prodCorr": "pending",
+      "selfCorr": 0.0109
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.38 < 1.58",
+      "Fitness 0.11 < 1.0",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:17:25.983Z"
+  },
+  {
+    "experiment": 44,
+    "id": "1YWoW2kQ",
+    "theme": "Cashflow_Yield",
+    "code": "group_rank(cashflow_op / (assets + 0.01), subindustry)",
+    "metrics": {
+      "sharpe": 0.19,
+      "fitness": 0.07,
+      "turnover": 0.0199,
+      "prodCorr": "pending",
+      "selfCorr": -0.1953
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe 0.19 < 1.58",
+      "Fitness 0.07 < 1.0",
+      "Turnover 2.0% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS, LOW_SUB_UNIVERSE_SHARPE",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:20:22.987Z"
+  },
+  {
+    "experiment": 45,
+    "id": "3q0EGrMe",
+    "theme": "Op_Margin_Trend",
+    "code": "group_rank(ts_delta(operating_income / (sales + 0.01), 252), subindustry)",
+    "metrics": {
+      "sharpe": -0.11,
+      "fitness": -0.02,
+      "turnover": 0.0419,
+      "prodCorr": "pending",
+      "selfCorr": -0.01
+    },
+    "status": "REJECTED",
+    "reasons": [
+      "Sharpe -0.11 < 1.58",
+      "Fitness -0.02 < 1.0",
+      "Turnover 4.2% outside 5%-35%",
+      "Failed platform checks: LOW_SHARPE, LOW_FITNESS",
+      "Prod corr pending > 0.55"
+    ],
+    "timestamp": "2026-11-16T19:23:14.975Z"
+  }
+]

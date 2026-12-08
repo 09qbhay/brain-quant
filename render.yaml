@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: brain-cloud-control-centre
+    runtime: docker
+    dockerfilePath: ./Dockerfile.cloud
+    healthCheckPath: /healthz
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: CLOUD_DATA_DIR
+        value: /var/data/cloud_data
+      - key: DASHBOARD_PASSWORD
+        sync: false
+      - key: AGENT_TOKEN
+        sync: false
+    disk:
+      name: cloud-data
+      mountPath: /var/data/cloud_data
+      sizeGB: 1

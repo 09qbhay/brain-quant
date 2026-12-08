@@ -1,0 +1,30 @@
+[
+  {
+    "id": "prompt-brain-default",
+    "title": "BRAIN Alpha Research (VolAdj + Fnd2)",
+    "category": "WorldQuant BRAIN",
+    "targetAgent": "brain-agent",
+    "projectDir": "C:\\Users\\abhay\\Downloads\\New folder\\prompt",
+    "content": "Run autonomous WorldQuant BRAIN research prioritizing VolAdj_Liquidity_Quality and Fnd2_Anl_Rev candidates with self-correlation < 0.70 and automatic OS submission.",
+    "isDefault": true,
+    "version": 1,
+    "history": [],
+    "createdAt": 1796715334007,
+    "updatedAt": 1796715334007,
+    "lastRunAt": 1796716460350
+  },
+  {
+    "id": "prompt-claude-health",
+    "title": "Claude Code: Project Health & Tests",
+    "category": "Engineering",
+    "targetAgent": "claude-cli",
+    "projectDir": "C:\\Users\\abhay\\Downloads\\New folder\\prompt",
+    "content": "Inspect the repository status and run node test_permissions.js to verify all dashboard, permission, and security checks pass.",
+    "isDefault": false,
+    "version": 1,
+    "history": [],
+    "createdAt": 1796715334007,
+    "updatedAt": 1796715334007,
+    "lastRunAt": null
+  }
+]
