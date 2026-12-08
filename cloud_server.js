@@ -280,8 +280,15 @@ const CLOUD_HTML = `<!DOCTYPE html>
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toggleForm(id) { const el = document.getElementById(id); el.style.display = el.style.display === 'none' ? 'block' : 'none'; }
 async function api(url, opts = {}) {
-  const res = await fetch(url, { credentials:'same-origin', ...opts, headers:{ 'Content-Type':'application/json', ...(opts.headers||{}) } });
-  const data = await res.json().catch(() => ({}));
+  let res = await fetch(url, { credentials:'same-origin', ...opts, headers:{ 'Content-Type':'application/json', ...(opts.headers||{}) } });
+  let data = await res.json().catch(() => ({}));
+  if (res.status === 403 && data.code === 'STEP_UP_REQUIRED') {
+    const ok = await verifyBiometric();
+    if (ok) {
+      res = await fetch(url, { credentials:'same-origin', ...opts, headers:{ 'Content-Type':'application/json', ...(opts.headers||{}) } });
+      data = await res.json().catch(() => ({}));
+    }
+  }
   if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
   return data;
 }
@@ -340,8 +347,9 @@ async function verifyBiometric() {
       })
     });
     document.getElementById('authMsg').textContent = 'Biometric step-up verified (3 min window).';
-    loadAll();
-  } catch (e) { document.getElementById('authMsg').textContent = 'Biometric error: ' + e.message; }
+    document.getElementById('stepUpStatus').textContent = 'Biometric Verified (3m)';
+    return true;
+  } catch (e) { document.getElementById('authMsg').textContent = 'Biometric error: ' + e.message; return false; }
 }
 
 async function revokeSessions() {

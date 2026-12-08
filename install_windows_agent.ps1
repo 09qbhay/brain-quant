@@ -16,5 +16,12 @@ $Action = New-ScheduledTaskAction -Execute $NodePath -Argument "`"$WorkDir\windo
 $Trigger = New-ScheduledTaskTrigger -AtLogOn
 $Settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -RestartCount 999 -RestartInterval (New-TimeSpan -Minutes 1) -StartWhenAvailable
 
-Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Force | Out-Null
-Write-Host "Registered Windows Scheduled Task '$TaskName' (AtLogOn, respects Windows login/lock screen)."
+try {
+  Register-ScheduledTask -TaskName $TaskName -Action $Action -Trigger $Trigger -Settings $Settings -Force -ErrorAction Stop | Out-Null
+  Write-Host "Registered Windows Scheduled Task '$TaskName' (AtLogOn, respects Windows login/lock screen)."
+} catch {
+  $RunKey = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Run"
+  $CmdLine = "`"$NodePath`" `"$WorkDir\windows_agent.js`""
+  Set-ItemProperty -Path $RunKey -Name $TaskName -Value $CmdLine
+  Write-Host "Registered per-user Windows Startup entry '$TaskName' in HKCU Run (no admin needed, respects Windows login/lock screen)."
+}

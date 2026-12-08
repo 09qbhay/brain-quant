@@ -28,7 +28,7 @@ function loadConfig(opts = {}) {
   const cfgPath = path.join(__dirname, 'cloud_config.json');
   let fileCfg = {};
   try {
-    if (fs.existsSync(cfgPath)) fileCfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+    if (fs.existsSync(cfgPath)) fileCfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8').replace(/^\uFEFF/, ''));
   } catch (e) {}
 
   let defaultToken = '';
@@ -196,6 +196,10 @@ class WindowsAgent {
         } else if (action === 'stop') {
           if (fs.existsSync(PAUSE_SIGNAL)) fs.unlinkSync(PAUSE_SIGNAL);
           fs.writeFileSync(STOP_SIGNAL, new Date().toISOString(), 'utf8');
+          const st = getLiveStatus();
+          if (st.alive && st.pid) {
+            try { process.kill(st.pid, 'SIGTERM'); } catch (e) {}
+          }
         } else if (action === 'start_2_workers') {
           if (fs.existsSync(PAUSE_SIGNAL)) fs.unlinkSync(PAUSE_SIGNAL);
           const st = getLiveStatus();
